@@ -1,0 +1,11 @@
+{
+  "sample_count": 480,
+  "strata": 30,
+  "unique_pixels": 480,
+  "frame_weight_closure": "PASS",
+  "sample_weight_expands_to_frame": "PASS",
+  "unlabelled_estimator_blocks_final_accuracy": "PASS",
+  "synthetic_perfect_classified_subset_OA": "PASS",
+  "synthetic_area_adjusted_estimator": "PASS",
+  "reference_labels": "NOT_COLLECTED"
+}

@@ -1,0 +1,27 @@
+check,error_count,status
+synthetic edge cases (6),0,PASS
+support agrees with pilot,0,PASS
+model availability,0,PASS
+Q3 valid counts match source,0,PASS
+all Q3 observations reconstructed,0,PASS
+permissive event magnitude equals pre minus trough,0,PASS
+permissive loss duration positive,0,PASS
+permissive primary loss threshold,0,PASS
+permissive paired recovery chronology,0,PASS
+permissive event count equals earlier + primary + later,0,PASS
+permissive no paired gain without loss,0,PASS
+baseline event magnitude equals pre minus trough,0,PASS
+baseline loss duration positive,0,PASS
+baseline primary loss threshold,0,PASS
+baseline paired recovery chronology,0,PASS
+baseline event count equals earlier + primary + later,0,PASS
+baseline no paired gain without loss,0,PASS
+baseline event count <=3,0,PASS
+baseline status domain,0,PASS
+conservative event magnitude equals pre minus trough,0,PASS
+conservative loss duration positive,0,PASS
+conservative primary loss threshold,0,PASS
+conservative paired recovery chronology,0,PASS
+conservative event count equals earlier + primary + later,0,PASS
+conservative no paired gain without loss,0,PASS
+loss masks nested by threshold,0,PASS

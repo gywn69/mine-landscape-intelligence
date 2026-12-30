@@ -1,0 +1,441 @@
+module,artifact,band,band_name,stored_dtype,scale_to_physical,units,nodata,description
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,1,Y2000_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,2,Y2000_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,3,Y2000_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,4,Y2000_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,5,Y2000_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,6,Y2000_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,7,Y2000_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,8,Y2000_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,9,Y2000_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,10,Y2000_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,11,Y2000_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,12,Y2001_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,13,Y2001_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,14,Y2001_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,15,Y2001_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,16,Y2001_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,17,Y2001_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,18,Y2001_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,19,Y2001_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,20,Y2001_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,21,Y2001_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,22,Y2001_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,23,Y2002_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,24,Y2002_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,25,Y2002_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,26,Y2002_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,27,Y2002_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,28,Y2002_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,29,Y2002_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,30,Y2002_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,31,Y2002_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,32,Y2002_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,33,Y2002_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,34,Y2003_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,35,Y2003_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,36,Y2003_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,37,Y2003_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,38,Y2003_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,39,Y2003_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,40,Y2003_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,41,Y2003_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,42,Y2003_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,43,Y2003_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2000_2003.tif,44,Y2003_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,1,Y2004_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,2,Y2004_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,3,Y2004_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,4,Y2004_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,5,Y2004_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,6,Y2004_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,7,Y2004_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,8,Y2004_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,9,Y2004_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,10,Y2004_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,11,Y2004_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,12,Y2005_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,13,Y2005_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,14,Y2005_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,15,Y2005_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,16,Y2005_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,17,Y2005_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,18,Y2005_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,19,Y2005_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,20,Y2005_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,21,Y2005_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,22,Y2005_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,23,Y2006_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,24,Y2006_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,25,Y2006_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,26,Y2006_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,27,Y2006_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,28,Y2006_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,29,Y2006_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,30,Y2006_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,31,Y2006_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,32,Y2006_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,33,Y2006_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,34,Y2007_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,35,Y2007_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,36,Y2007_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,37,Y2007_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,38,Y2007_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,39,Y2007_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,40,Y2007_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,41,Y2007_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,42,Y2007_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,43,Y2007_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2004_2007.tif,44,Y2007_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,1,Y2008_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,2,Y2008_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,3,Y2008_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,4,Y2008_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,5,Y2008_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,6,Y2008_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,7,Y2008_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,8,Y2008_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,9,Y2008_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,10,Y2008_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,11,Y2008_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,12,Y2009_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,13,Y2009_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,14,Y2009_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,15,Y2009_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,16,Y2009_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,17,Y2009_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,18,Y2009_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,19,Y2009_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,20,Y2009_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,21,Y2009_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,22,Y2009_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,23,Y2010_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,24,Y2010_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,25,Y2010_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,26,Y2010_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,27,Y2010_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,28,Y2010_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,29,Y2010_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,30,Y2010_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,31,Y2010_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,32,Y2010_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,33,Y2010_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,34,Y2011_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,35,Y2011_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,36,Y2011_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,37,Y2011_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,38,Y2011_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,39,Y2011_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,40,Y2011_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,41,Y2011_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,42,Y2011_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,43,Y2011_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2008_2011.tif,44,Y2011_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,1,Y2012_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,2,Y2012_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,3,Y2012_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,4,Y2012_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,5,Y2012_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,6,Y2012_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,7,Y2012_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,8,Y2012_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,9,Y2012_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,10,Y2012_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,11,Y2012_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,12,Y2013_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,13,Y2013_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,14,Y2013_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,15,Y2013_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,16,Y2013_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,17,Y2013_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,18,Y2013_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,19,Y2013_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,20,Y2013_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,21,Y2013_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,22,Y2013_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,23,Y2014_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,24,Y2014_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,25,Y2014_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,26,Y2014_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,27,Y2014_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,28,Y2014_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,29,Y2014_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,30,Y2014_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,31,Y2014_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,32,Y2014_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,33,Y2014_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,34,Y2015_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,35,Y2015_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,36,Y2015_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,37,Y2015_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,38,Y2015_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,39,Y2015_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,40,Y2015_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,41,Y2015_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,42,Y2015_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,43,Y2015_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2012_2015.tif,44,Y2015_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,1,Y2016_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,2,Y2016_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,3,Y2016_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,4,Y2016_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,5,Y2016_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,6,Y2016_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,7,Y2016_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,8,Y2016_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,9,Y2016_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,10,Y2016_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,11,Y2016_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,12,Y2017_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,13,Y2017_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,14,Y2017_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,15,Y2017_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,16,Y2017_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,17,Y2017_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,18,Y2017_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,19,Y2017_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,20,Y2017_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,21,Y2017_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,22,Y2017_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,23,Y2018_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,24,Y2018_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,25,Y2018_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,26,Y2018_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,27,Y2018_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,28,Y2018_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,29,Y2018_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,30,Y2018_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,31,Y2018_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,32,Y2018_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,33,Y2018_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,34,Y2019_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,35,Y2019_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,36,Y2019_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,37,Y2019_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,38,Y2019_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,39,Y2019_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,40,Y2019_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,41,Y2019_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,42,Y2019_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,43,Y2019_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2016_2019.tif,44,Y2019_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,1,Y2020_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,2,Y2020_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,3,Y2020_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,4,Y2020_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,5,Y2020_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,6,Y2020_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,7,Y2020_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,8,Y2020_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,9,Y2020_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,10,Y2020_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,11,Y2020_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,12,Y2021_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,13,Y2021_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,14,Y2021_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,15,Y2021_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,16,Y2021_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,17,Y2021_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,18,Y2021_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,19,Y2021_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,20,Y2021_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,21,Y2021_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,22,Y2021_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,23,Y2022_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,24,Y2022_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,25,Y2022_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,26,Y2022_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,27,Y2022_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,28,Y2022_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,29,Y2022_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,30,Y2022_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,31,Y2022_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,32,Y2022_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,33,Y2022_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,34,Y2023_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,35,Y2023_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,36,Y2023_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,37,Y2023_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,38,Y2023_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,39,Y2023_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,40,Y2023_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,41,Y2023_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,42,Y2023_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,43,Y2023_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2020_2023.tif,44,Y2023_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,1,Y2024_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,2,Y2024_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,3,Y2024_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,4,Y2024_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,5,Y2024_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,6,Y2024_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,7,Y2024_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,8,Y2024_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,9,Y2024_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,10,Y2024_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,11,Y2024_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,12,Y2025_NBR,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,13,Y2025_NDVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,14,Y2025_NDMI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,15,Y2025_BSI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,16,Y2025_EVI,Int16,0.0001,index unit,-32768.0,"Annual spectral index, stored ×10000"
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,17,Y2025_NOBS_NBR,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,18,Y2025_NOBS_NDVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,19,Y2025_NOBS_NDMI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,20,Y2025_NOBS_BSI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,21,Y2025_NOBS_EVI,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+annual_cube_raw,M01_Phase13_Spectral_Cube_2024_2025.tif,22,Y2025_NOBS_COMMON,Int16,1,count,-32768.0,Valid observations / unique-date count for indicated index or common mask
+landtrendr_audit,landtrendr_q3_mosaic.tif,1,AOI_SUPPORT,Int32,1,binary,-32768.0,Binary diagnostic or eligibility rule in corresponding phase README
+landtrendr_audit,landtrendr_q3_mosaic.tif,2,VALID_YEARS_GE1,Int32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+landtrendr_audit,landtrendr_q3_mosaic.tif,3,VALID_YEARS_GE3,Int32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+landtrendr_audit,landtrendr_q3_mosaic.tif,4,VALID_YEARS_GE5,Int32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+landtrendr_audit,landtrendr_q3_mosaic.tif,5,FIT_OK,Int32,1,binary,-32768.0,Binary diagnostic or eligibility rule in corresponding phase README
+landtrendr_audit,landtrendr_q3_mosaic.tif,6,N_VERT,Int32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+landtrendr_audit,landtrendr_q3_mosaic.tif,7,RMSE_X10000,Int32,0.0001,NBR,-32768.0,Residual RMSE stored ×10000; see fit QA notes
+landtrendr_audit,landtrendr_q3_mosaic.tif,8,VYEAR_1,Int32,1,year,-32768.0,Calendar year at numbered fitted vertex
+landtrendr_audit,landtrendr_q3_mosaic.tif,9,VYEAR_2,Int32,1,year,-32768.0,Calendar year at numbered fitted vertex
+landtrendr_audit,landtrendr_q3_mosaic.tif,10,VYEAR_3,Int32,1,year,-32768.0,Calendar year at numbered fitted vertex
+landtrendr_audit,landtrendr_q3_mosaic.tif,11,VYEAR_4,Int32,1,year,-32768.0,Calendar year at numbered fitted vertex
+landtrendr_audit,landtrendr_q3_mosaic.tif,12,VYEAR_5,Int32,1,year,-32768.0,Calendar year at numbered fitted vertex
+landtrendr_audit,landtrendr_q3_mosaic.tif,13,VYEAR_6,Int32,1,year,-32768.0,Calendar year at numbered fitted vertex
+landtrendr_audit,landtrendr_q3_mosaic.tif,14,VYEAR_7,Int32,1,year,-32768.0,Calendar year at numbered fitted vertex
+landtrendr_audit,landtrendr_q3_mosaic.tif,15,VNBR_1,Int32,0.0001,NBR,-32768.0,"Fitted NBR at numbered LandTrendr vertex, stored ×10000"
+landtrendr_audit,landtrendr_q3_mosaic.tif,16,VNBR_2,Int32,0.0001,NBR,-32768.0,"Fitted NBR at numbered LandTrendr vertex, stored ×10000"
+landtrendr_audit,landtrendr_q3_mosaic.tif,17,VNBR_3,Int32,0.0001,NBR,-32768.0,"Fitted NBR at numbered LandTrendr vertex, stored ×10000"
+landtrendr_audit,landtrendr_q3_mosaic.tif,18,VNBR_4,Int32,0.0001,NBR,-32768.0,"Fitted NBR at numbered LandTrendr vertex, stored ×10000"
+landtrendr_audit,landtrendr_q3_mosaic.tif,19,VNBR_5,Int32,0.0001,NBR,-32768.0,"Fitted NBR at numbered LandTrendr vertex, stored ×10000"
+landtrendr_audit,landtrendr_q3_mosaic.tif,20,VNBR_6,Int32,0.0001,NBR,-32768.0,"Fitted NBR at numbered LandTrendr vertex, stored ×10000"
+landtrendr_audit,landtrendr_q3_mosaic.tif,21,VNBR_7,Int32,0.0001,NBR,-32768.0,"Fitted NBR at numbered LandTrendr vertex, stored ×10000"
+landtrendr_audit,landtrendr_q3_fit_qa.tif,1,RMSE_RECONSTRUCTED_X10000,Int32,0.0001,NBR,-32768.0,Residual RMSE stored ×10000; see fit QA notes
+landtrendr_audit,landtrendr_q3_fit_qa.tif,2,FITTED_VERTEX_OUTSIDE_NBR_RANGE,Int32,1,binary,-32768.0,Binary diagnostic or eligibility rule in corresponding phase README
+landtrendr_audit,landtrendr_q3_fit_qa.tif,3,EE_RMSE_ZERO,Int32,1,binary,-32768.0,Binary diagnostic or eligibility rule in corresponding phase README
+spectral_events,spectral_event_metrics.tif,1,EVENT_STATUS,Float32,1,category,-32768.0,0 no qualifying loss; 1 loss with insufficient gain; 2 paired rebound; 3 no post-trough interval
+spectral_events,spectral_event_metrics.tif,2,QUALIFYING_LOSS_COUNT,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+spectral_events,spectral_event_metrics.tif,3,QA_FLAGS,Float32,1,bitfield,-32768.0,Additive bitfield; see bitfield_dictionary.csv
+spectral_events,spectral_event_metrics.tif,4,SCREEN_OK,Float32,1,binary,-32768.0,Binary diagnostic or eligibility rule in corresponding phase README
+spectral_events,spectral_event_metrics.tif,5,RMSE_RECONSTRUCTED,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+spectral_events,spectral_event_metrics.tif,6,PRIMARY_LOSS_START,Float32,1,year,-32768.0,"Fitted calendar vertex year, not observed event date"
+spectral_events,spectral_event_metrics.tif,7,PRIMARY_LOSS_TROUGH,Float32,1,year,-32768.0,"Fitted calendar vertex year, not observed event date"
+spectral_events,spectral_event_metrics.tif,8,LOSS_MAG_NBR,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+spectral_events,spectral_event_metrics.tif,9,LOSS_DURATION_YR,Float32,1,ratio,-32768.0,Recovery gain divided by primary loss magnitude
+spectral_events,spectral_event_metrics.tif,10,LOSS_RATE_NBR_YR,Float32,1,index/year,-32768.0,Spectral index change divided by elapsed years
+spectral_events,spectral_event_metrics.tif,11,PRE_LOSS_NBR,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+spectral_events,spectral_event_metrics.tif,12,TROUGH_NBR,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+spectral_events,spectral_event_metrics.tif,13,EARLIER_LOSS_COUNT,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+spectral_events,spectral_event_metrics.tif,14,LATER_LOSS_COUNT,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+spectral_events,spectral_event_metrics.tif,15,RECOVERY_WINDOW_END,Float32,1,year,-32768.0,"Fitted calendar vertex year, not observed event date"
+spectral_events,spectral_event_metrics.tif,16,RECOVERY_PEAK_GAIN_NBR,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+spectral_events,spectral_event_metrics.tif,17,RECOVERY_PEAK_RATIO,Float32,1,ratio,-32768.0,Recovery gain divided by primary loss magnitude
+spectral_events,spectral_event_metrics.tif,18,WINDOW_END_NET_GAIN_NBR,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+spectral_events,spectral_event_metrics.tif,19,WINDOW_END_RATIO,Float32,1,ratio,-32768.0,Recovery gain divided by primary loss magnitude
+spectral_events,spectral_event_metrics.tif,20,RECOVERY_START,Float32,1,year,-32768.0,"Fitted calendar vertex year, not observed event date"
+spectral_events,spectral_event_metrics.tif,21,RECOVERY_PEAK_YEAR,Float32,1,year,-32768.0,"Fitted calendar vertex year, not observed event date"
+spectral_events,spectral_event_metrics.tif,22,TROUGH_TO_PEAK_YR,Float32,1,years,-32768.0,Elapsed or inter-model year range
+spectral_events,spectral_event_metrics.tif,23,RECOVERY_RATE_NBR_YR,Float32,1,index/year,-32768.0,Spectral index change divided by elapsed years
+spectral_events,spectral_event_metrics.tif,24,LOSS_EVENT_1_START,Float32,1,year,-32768.0,"Fitted calendar vertex year, not observed event date"
+spectral_events,spectral_event_metrics.tif,25,LOSS_EVENT_1_END,Float32,1,year,-32768.0,"Fitted calendar vertex year, not observed event date"
+spectral_events,spectral_event_metrics.tif,26,LOSS_EVENT_1_MAG,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+spectral_events,spectral_event_metrics.tif,27,LOSS_EVENT_2_START,Float32,1,year,-32768.0,"Fitted calendar vertex year, not observed event date"
+spectral_events,spectral_event_metrics.tif,28,LOSS_EVENT_2_END,Float32,1,year,-32768.0,"Fitted calendar vertex year, not observed event date"
+spectral_events,spectral_event_metrics.tif,29,LOSS_EVENT_2_MAG,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+spectral_events,spectral_event_metrics.tif,30,LOSS_EVENT_3_START,Float32,1,year,-32768.0,"Fitted calendar vertex year, not observed event date"
+spectral_events,spectral_event_metrics.tif,31,LOSS_EVENT_3_END,Float32,1,year,-32768.0,"Fitted calendar vertex year, not observed event date"
+spectral_events,spectral_event_metrics.tif,32,LOSS_EVENT_3_MAG,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+trajectory_screening,trajectory_classes_mmu9.tif,1,CLASS_MMU9,Byte,1,category,255.0,Deterministic trajectory screening class; see class_dictionary.csv
+trajectory_screening,multi_index_trajectories.tif,1,CLASS_RAW,Float32,1,category,-32768.0,Deterministic trajectory screening class; see class_dictionary.csv
+trajectory_screening,multi_index_trajectories.tif,2,CLASS_MMU9,Float32,1,category,-32768.0,Deterministic trajectory screening class; see class_dictionary.csv
+trajectory_screening,multi_index_trajectories.tif,3,CLASS_PERMISSIVE,Float32,1,category,-32768.0,Deterministic trajectory screening class; see class_dictionary.csv
+trajectory_screening,multi_index_trajectories.tif,4,CLASS_CONSERVATIVE,Float32,1,category,-32768.0,Deterministic trajectory screening class; see class_dictionary.csv
+trajectory_screening,multi_index_trajectories.tif,5,CLASS_AGREEMENT_ALL3,Float32,1,binary,-32768.0,Binary diagnostic or eligibility rule in corresponding phase README
+trajectory_screening,multi_index_trajectories.tif,6,PATCH_SIZE_PIXELS,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+trajectory_screening,multi_index_trajectories.tif,7,SMALL_PATCH_FLAG,Float32,1,binary,-32768.0,Binary diagnostic or eligibility rule in corresponding phase README
+trajectory_screening,multi_index_trajectories.tif,8,PHASE22_QA_FLAGS,Float32,1,bitfield,-32768.0,Additive bitfield; see bitfield_dictionary.csv
+trajectory_screening,multi_index_trajectories.tif,9,SCREEN_OK,Float32,1,binary,-32768.0,Binary diagnostic or eligibility rule in corresponding phase README
+trajectory_screening,multi_index_trajectories.tif,10,LOSS_VOTES,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+trajectory_screening,multi_index_trajectories.tif,11,LOSS_AVAILABLE,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+trajectory_screening,multi_index_trajectories.tif,12,REBOUND_VOTES,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+trajectory_screening,multi_index_trajectories.tif,13,REBOUND_AVAILABLE,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+trajectory_screening,multi_index_trajectories.tif,14,RECENT_VOTES,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+trajectory_screening,multi_index_trajectories.tif,15,RECENT_AVAILABLE,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+trajectory_screening,multi_index_trajectories.tif,16,PERSIST_NBR_GATE,Float32,1,binary,-32768.0,Binary diagnostic or eligibility rule in corresponding phase README
+trajectory_screening,multi_index_trajectories.tif,17,LOSS_ORIENTED_DELTA_NDVI,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+trajectory_screening,multi_index_trajectories.tif,18,LOSS_MIN_VALID_YEARS_NDVI,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+trajectory_screening,multi_index_trajectories.tif,19,LOSS_ORIENTED_DELTA_NDMI,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+trajectory_screening,multi_index_trajectories.tif,20,LOSS_MIN_VALID_YEARS_NDMI,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+trajectory_screening,multi_index_trajectories.tif,21,LOSS_ORIENTED_DELTA_BSI,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+trajectory_screening,multi_index_trajectories.tif,22,LOSS_MIN_VALID_YEARS_BSI,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+trajectory_screening,multi_index_trajectories.tif,23,LOSS_ORIENTED_DELTA_EVI,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+trajectory_screening,multi_index_trajectories.tif,24,LOSS_MIN_VALID_YEARS_EVI,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+trajectory_screening,multi_index_trajectories.tif,25,PEAK_ORIENTED_DELTA_NDVI,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+trajectory_screening,multi_index_trajectories.tif,26,PEAK_MIN_VALID_YEARS_NDVI,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+trajectory_screening,multi_index_trajectories.tif,27,PEAK_ORIENTED_DELTA_NDMI,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+trajectory_screening,multi_index_trajectories.tif,28,PEAK_MIN_VALID_YEARS_NDMI,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+trajectory_screening,multi_index_trajectories.tif,29,PEAK_ORIENTED_DELTA_BSI,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+trajectory_screening,multi_index_trajectories.tif,30,PEAK_MIN_VALID_YEARS_BSI,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+trajectory_screening,multi_index_trajectories.tif,31,PEAK_ORIENTED_DELTA_EVI,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+trajectory_screening,multi_index_trajectories.tif,32,PEAK_MIN_VALID_YEARS_EVI,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+trajectory_screening,multi_index_trajectories.tif,33,RECENT_ORIENTED_DELTA_NDVI,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+trajectory_screening,multi_index_trajectories.tif,34,RECENT_MIN_VALID_YEARS_NDVI,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+trajectory_screening,multi_index_trajectories.tif,35,RECENT_ORIENTED_DELTA_NDMI,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+trajectory_screening,multi_index_trajectories.tif,36,RECENT_MIN_VALID_YEARS_NDMI,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+trajectory_screening,multi_index_trajectories.tif,37,RECENT_ORIENTED_DELTA_BSI,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+trajectory_screening,multi_index_trajectories.tif,38,RECENT_MIN_VALID_YEARS_BSI,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+trajectory_screening,multi_index_trajectories.tif,39,RECENT_ORIENTED_DELTA_EVI,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+trajectory_screening,multi_index_trajectories.tif,40,RECENT_MIN_VALID_YEARS_EVI,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+uncertainty,uncertainty_q1_q3_q5.tif,1,Q1_CLASS_RAW,Float32,1,category,-32768.0,Deterministic trajectory screening class; see class_dictionary.csv
+uncertainty,uncertainty_q1_q3_q5.tif,2,Q1_CLASS_MMU9,Float32,1,category,-32768.0,Deterministic trajectory screening class; see class_dictionary.csv
+uncertainty,uncertainty_q1_q3_q5.tif,3,Q1_COMMON_RMSE,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+uncertainty,uncertainty_q1_q3_q5.tif,4,Q1_EVAL_YEARS,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+uncertainty,uncertainty_q1_q3_q5.tif,5,Q3_CLASS_RAW,Float32,1,category,-32768.0,Deterministic trajectory screening class; see class_dictionary.csv
+uncertainty,uncertainty_q1_q3_q5.tif,6,Q3_CLASS_MMU9,Float32,1,category,-32768.0,Deterministic trajectory screening class; see class_dictionary.csv
+uncertainty,uncertainty_q1_q3_q5.tif,7,Q3_COMMON_RMSE,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+uncertainty,uncertainty_q1_q3_q5.tif,8,Q3_EVAL_YEARS,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+uncertainty,uncertainty_q1_q3_q5.tif,9,Q5_CLASS_RAW,Float32,1,category,-32768.0,Deterministic trajectory screening class; see class_dictionary.csv
+uncertainty,uncertainty_q1_q3_q5.tif,10,Q5_CLASS_MMU9,Float32,1,category,-32768.0,Deterministic trajectory screening class; see class_dictionary.csv
+uncertainty,uncertainty_q1_q3_q5.tif,11,Q5_COMMON_RMSE,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+uncertainty,uncertainty_q1_q3_q5.tif,12,Q5_EVAL_YEARS,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+uncertainty,uncertainty_q1_q3_q5.tif,13,MODEL_COUNT,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+uncertainty,uncertainty_q1_q3_q5.tif,14,LOSS_MODEL_COUNT,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+uncertainty,uncertainty_q1_q3_q5.tif,15,PAIRED_MODEL_COUNT,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+uncertainty,uncertainty_q1_q3_q5.tif,16,MMU_REBOUND_MODEL_COUNT,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+uncertainty,uncertainty_q1_q3_q5.tif,17,PERSISTENT_MODEL_COUNT,Float32,1,count,-32768.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+uncertainty,uncertainty_q1_q3_q5.tif,18,CLASS_RAW_AGREE_ALL3,Float32,1,binary,-32768.0,Binary diagnostic or eligibility rule in corresponding phase README
+uncertainty,uncertainty_q1_q3_q5.tif,19,CLASS_MMU_AGREE_ALL3,Float32,1,binary,-32768.0,Binary diagnostic or eligibility rule in corresponding phase README
+uncertainty,uncertainty_q1_q3_q5.tif,20,COMMON_Q3_YEARS,Float32,1,years,-32768.0,Count of valid annual observations under corresponding rule/window
+uncertainty,uncertainty_q1_q3_q5.tif,21,LOSS_START_RANGE_YR,Float32,1,years,-32768.0,Elapsed or inter-model year range
+uncertainty,uncertainty_q1_q3_q5.tif,22,LOSS_TROUGH_RANGE_YR,Float32,1,years,-32768.0,Elapsed or inter-model year range
+uncertainty,uncertainty_q1_q3_q5.tif,23,LOSS_MAG_RANGE_NBR,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+uncertainty,uncertainty_q1_q3_q5.tif,24,REBOUND_PEAK_RANGE_YR,Float32,1,years,-32768.0,Elapsed or inter-model year range
+uncertainty,uncertainty_q1_q3_q5.tif,25,REBOUND_GAIN_RANGE_NBR,Float32,1,index unit,-32768.0,"True spectral-index value, change or residual as named; see phase methods"
+monitoring_triage,monitoring_actions.tif,1,ACTION_CODE,Float32,1,category,-9999.0,Exclusive operational action: see action_dictionary.csv
+monitoring_triage,monitoring_actions.tif,2,DELTA_NDVI,Float32,1,index unit,-9999.0,"Late epoch median minus early epoch median, true index units"
+monitoring_triage,monitoring_actions.tif,3,DELTA_NBR,Float32,1,index unit,-9999.0,"Late epoch median minus early epoch median, true index units"
+monitoring_triage,monitoring_actions.tif,4,VALID_EARLY_YEARS,Float32,1,years,-9999.0,Count of valid annual observations under corresponding rule/window
+monitoring_triage,monitoring_actions.tif,5,VALID_LATE_YEARS,Float32,1,years,-9999.0,Count of valid annual observations under corresponding rule/window
+monitoring_triage,monitoring_actions.tif,6,Q3_CLASS_MMU9,Float32,1,category,-9999.0,Deterministic trajectory screening class; see class_dictionary.csv
+monitoring_triage,monitoring_actions.tif,7,MODEL_COUNT,Float32,1,count,-9999.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+monitoring_triage,monitoring_actions.tif,8,LOSS_MODEL_COUNT,Float32,1,count,-9999.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+monitoring_triage,monitoring_actions.tif,9,MMU_REBOUND_MODEL_COUNT,Float32,1,count,-9999.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+monitoring_triage,monitoring_actions.tif,10,PERSISTENT_MODEL_COUNT,Float32,1,count,-9999.0,"Number of items indicated by band name (models, events, indices, vertices or pixels)"
+monitoring_triage,monitoring_actions.tif,11,CLASS_MMU_AGREE_ALL3,Float32,1,binary,-9999.0,Binary diagnostic or eligibility rule in corresponding phase README
+monitoring_triage,monitoring_actions.tif,12,REASON_FLAGS,Float32,1,bitfield,-9999.0,Additive bitfield; see bitfield_dictionary.csv
+monitoring_triage,monitoring_actions.tif,13,ZONE_ID,Float32,1,category,-9999.0,Audit subzone Z01–Z03 (1–3)
+spatial_optimization,decline_hotspots.tif,1,HOTSPOT_ID,Int32,1,ID,-9999.0,Retained 8-connected decline component ID; 0 otherwise within AOI
+access_optimization,access_proxy.tif,1,ELEVATION_M,Float32,1,m,-9999.0,Historical DSM surface elevation
+access_optimization,access_proxy.tif,2,SLOPE_DEG,Float32,1,degree,-9999.0,Horn 3×3 slope computed on historical DSM
+access_optimization,access_proxy.tif,3,ROAD_DISTANCE_CAPPED_M,Float32,1,m,-9999.0,Euclidean mapped-road raster-center distance; values limited to 6000 m
+access_optimization,access_proxy.tif,4,WATER_MASK,Float32,1,category,-9999.0,"Historical DSM WBM category 0 land, 1 ocean, 2 lake, 3 river"
+access_optimization,access_proxy.tif,5,HEIGHT_ERROR_M,Float32,1,m,-9999.0,"DSM height error estimate, not measured slope error"
+access_optimization,access_proxy.tif,6,EDIT_MASK,Float32,1,category,-9999.0,Copernicus EDM provider code; see source catalog
+access_optimization,access_proxy.tif,7,ROAD_MASK,Float32,1,binary,-9999.0,"Rasterized mapped road pixel, 0/1; absence does not prove no road"
+access_optimization,access_proxy.tif,8,STRICT_PROXY,Float32,1,binary,-9999.0,Historical access-proxy eligibility for named scenario; not safety clearance
+access_optimization,access_proxy.tif,9,CENTRAL_PROXY,Float32,1,binary,-9999.0,Historical access-proxy eligibility for named scenario; not safety clearance
+access_optimization,access_proxy.tif,10,BROAD_PROXY,Float32,1,binary,-9999.0,Historical access-proxy eligibility for named scenario; not safety clearance
+access_optimization,access_proxy.tif,11,RECENT_DECLINE,Float32,1,binary,-9999.0,Phase4 recent dual-index decline flag
+access_optimization,access_proxy.tif,12,HOTSPOT_ID,Float32,1,ID,-9999.0,Retained 8-connected decline component ID; 0 otherwise within AOI
+access_optimization_input,M01_Phase43_Terrain_Road_30m.tif,1,ELEVATION_M,Float32,1,m,-9999.0,Historical DSM surface elevation
+access_optimization_input,M01_Phase43_Terrain_Road_30m.tif,2,HEIGHT_ERROR_M,Float32,1,m,-9999.0,"DSM height error estimate, not measured slope error"
+access_optimization_input,M01_Phase43_Terrain_Road_30m.tif,3,EDIT_MASK,Float32,1,category,-9999.0,Copernicus EDM provider code; see source catalog
+access_optimization_input,M01_Phase43_Terrain_Road_30m.tif,4,FILL_MASK,Float32,1,category,-9999.0,Copernicus FLM provider code; see source catalog
+access_optimization_input,M01_Phase43_Terrain_Road_30m.tif,5,WATER_MASK,Float32,1,category,-9999.0,"Historical DSM WBM category 0 land, 1 ocean, 2 lake, 3 river"
+access_optimization_input,M01_Phase43_Terrain_Road_30m.tif,6,ROAD_MASK,Float32,1,binary,-9999.0,"Rasterized mapped road pixel, 0/1; absence does not prove no road"

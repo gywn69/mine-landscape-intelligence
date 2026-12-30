@@ -1,0 +1,12 @@
+{
+  "threshold": 0.1,
+  "counts": {
+    "CONSENSUS_STABLE": 273,
+    "CROSS_SENSOR_DISAGREEMENT": 84,
+    "CONSENSUS_INCREASE": 46,
+    "CONSENSUS_DECREASE": 44,
+    "CROSS_INDEX_DISAGREEMENT": 20,
+    "INSUFFICIENT_PAIRED_COVERAGE": 13
+  },
+  "meaning": "Recent change evidence screening only, no mine attribution or historic reclamation labels."
+}

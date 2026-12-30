@@ -1,0 +1,142 @@
+[
+  {
+    "role": "landsat_cube",
+    "filename": "drive-download-20261229T020328Z-1-001.zip",
+    "bytes": 326360124,
+    "sha256": "d82d9a91799c133e24ba4ff53f02b0baec6ad2a9b3c4749bf574f3b3486ad8b3",
+    "core_required": true
+  },
+  {
+    "role": "q3_tiles",
+    "filename": "drive-download-20261229T112802Z-1-001.zip",
+    "bytes": 18909499,
+    "sha256": "ad34e8f2a99edcb59f2ab47b4eb9289dbf638c76f528bb220d00d713ab9c40ce",
+    "core_required": true
+  },
+  {
+    "role": "q1q5_tiles",
+    "filename": "drive-download-20261229T134807Z-1-001.zip",
+    "bytes": 37164268,
+    "sha256": "7d68d157f5c6ab74319838e4dcf60a92994273584624f1e633e83c9bd20e2a66",
+    "core_required": true
+  },
+  {
+    "role": "s2_samples",
+    "filename": "drive-download-20261229T162830Z-1-001.zip",
+    "bytes": 287041,
+    "sha256": "6b80dcd1d853ae092f95e3f41e413b840f3d4f693f945159915bf2f914931fb8",
+    "core_required": true
+  },
+  {
+    "role": "pilot_2011",
+    "filename": "M01_Landsat_Pilot_Cube_2011.tif",
+    "bytes": 30210392,
+    "sha256": "eff0f6a6fab3915706ba532766f2acf7e2b6fc5d5a2add0b7c316ed3ee8df0a4",
+    "core_required": true
+  },
+  {
+    "role": "terrain",
+    "filename": "M01_Phase43_Terrain_Road_30m.tif",
+    "bytes": 27358784,
+    "sha256": "a20e81d9e1c1354facb7fa4eee32b0719d589f0e5c5c8db7ceec5920df32bcc8",
+    "core_required": true
+  },
+  {
+    "role": "phase02_a",
+    "filename": "M01_Reclamation_Intelligence-20261228T121324Z-1-001.zip",
+    "bytes": 2175082,
+    "sha256": "434d95da6cdc0d0f950e311817ee3d8ec8e226e4e065324deb58883e47f2dcf9",
+    "core_required": false
+  },
+  {
+    "role": "phase02_b",
+    "filename": "drive-download-20261228T122238Z-1-001.zip",
+    "bytes": 353835,
+    "sha256": "33a5de20366dc3917d96ab625504229c2f59e51907ce2b4e3c1947947e385039",
+    "core_required": false
+  },
+  {
+    "role": "phase11_pilots",
+    "filename": "drive-download-20261228T234241Z-1-001.zip",
+    "bytes": 93101151,
+    "sha256": "477a16cf3b866b905f08f6f0149cc65c03254fcfbc0da704dd8f47445ff367c7",
+    "core_required": false
+  },
+  {
+    "role": "phase11_metadata",
+    "filename": "M01_Landsat_Pilot_Metadata.csv",
+    "bytes": 268,
+    "sha256": "b1f89b6d7f57deb29ffacf73d28ba29e3bd6e653d83d0c5bb8e3bd9c4ab8d7d4",
+    "core_required": false
+  },
+  {
+    "role": "phase32_pilot",
+    "filename": "drive-download-20261229T150650Z-1-001.zip",
+    "bytes": 2755940,
+    "sha256": "b3926d680408da61878cb0d2d8670bc547b434d0be9e09344572b7a39b4f4807",
+    "core_required": false
+  },
+  {
+    "role": "phase32_historical",
+    "filename": "drive-download-20261229T152740Z-1-001.zip",
+    "bytes": 367441,
+    "sha256": "0026ed5125fb237a33a279efd442fe63231464fa12fa9152066862ed40da8626",
+    "core_required": false
+  },
+  {
+    "role": "phase32_aster",
+    "filename": "drive-download-20261229T154640Z-1-001.zip",
+    "bytes": 2260888,
+    "sha256": "b990b6c310dbbd9b0c13dcd9afcaeaab545e4572ebb90dbafac5a6102321871e",
+    "core_required": false
+  },
+  {
+    "role": "phase32_aster_gap",
+    "filename": "M01_P32C2_ASTER_GAP_M01V0060.csv",
+    "bytes": 48050,
+    "sha256": "eeb619fcd8cb07c8aec31f344efbc248fea32723ab4ce5a3689f1f786143e7fd",
+    "core_required": false
+  },
+  {
+    "role": "harmonization_1",
+    "filename": "M01_Harmonization_L5_L7_2000_2005.csv",
+    "bytes": 4541509,
+    "sha256": "01d21d207ebf3124396f5cb5ebdeae490de6766beca218fe0c79047cc76cae2a",
+    "core_required": false
+  },
+  {
+    "role": "harmonization_2",
+    "filename": "M01_Harmonization_L5_L7_2006_2011.csv",
+    "bytes": 3406379,
+    "sha256": "20ad549985bfc2d62e5321da61cc5d058eae554a235cbccd8192b3c818f84bbe",
+    "core_required": false
+  },
+  {
+    "role": "harmonization_3",
+    "filename": "M01_Harmonization_L7_L8_2013_2016.csv",
+    "bytes": 4702766,
+    "sha256": "ddf3a49339420e8f60d919799301dd6990f2f7cdd703a260f3cf3e314f9fd97e",
+    "core_required": false
+  },
+  {
+    "role": "harmonization_4",
+    "filename": "M01_Harmonization_L7_L8_2017_2021.csv",
+    "bytes": 9205919,
+    "sha256": "16d75abe40ab195e743f71da3c5378934b7f7b75a3d945fb60a944d0c4b4246d",
+    "core_required": false
+  },
+  {
+    "role": "harmonization_5",
+    "filename": "M01_Harmonization_L9_L8_2022_2023.csv",
+    "bytes": 2584811,
+    "sha256": "72941948bb0185c32d68cc56351871b72d14c79e11e461ba26f2bdc18bf75be4",
+    "core_required": false
+  },
+  {
+    "role": "harmonization_6",
+    "filename": "M01_Harmonization_L9_L8_2024_2025.csv",
+    "bytes": 1954434,
+    "sha256": "5680bea87d798bc05fd83aa4a742376221790f0a062bee2a09afc96cda361a02",
+    "core_required": false
+  }
+]

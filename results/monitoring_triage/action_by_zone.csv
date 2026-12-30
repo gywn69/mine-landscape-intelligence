@@ -1,0 +1,25 @@
+zone,action_code,action,pixels,hectares,percent_of_zone
+Z00,1,Recent dual-index decline — investigate,93347,8401.23,12.0918
+Z00,2,Historical corroborated loss — inspect,35210,3168.9,4.561
+Z00,3,Evidence gap / disagreement — resolve,269903,24291.27,34.9622
+Z00,4,Persistent rebound candidate — monitor,76120,6850.8,9.8603
+Z00,5,Rebound candidate — track,22910,2061.9,2.9677
+Z00,6,Other consistent baseline — routine scan,274495,24704.55,35.557
+Z01,1,Recent dual-index decline — investigate,19914,1792.26,8.4919
+Z01,2,Historical corroborated loss — inspect,11598,1043.82,4.9457
+Z01,3,Evidence gap / disagreement — resolve,118586,10672.74,50.5686
+Z01,4,Persistent rebound candidate — monitor,46459,4181.31,19.8115
+Z01,5,Rebound candidate — track,18143,1632.87,7.7367
+Z01,6,Other consistent baseline — routine scan,19805,1782.45,8.4454
+Z02,1,Recent dual-index decline — investigate,68195,6137.55,19.2001
+Z02,2,Historical corroborated loss — inspect,19037,1713.33,5.3598
+Z02,3,Evidence gap / disagreement — resolve,89768,8079.12,25.2739
+Z02,4,Persistent rebound candidate — monitor,20215,1819.35,5.6915
+Z02,5,Rebound candidate — track,4539,408.51,1.2779
+Z02,6,Other consistent baseline — routine scan,153427,13808.43,43.1968
+Z03,1,Recent dual-index decline — investigate,5238,471.42,2.8733
+Z03,2,Historical corroborated loss — inspect,4575,411.75,2.5096
+Z03,3,Evidence gap / disagreement — resolve,61549,5539.41,33.7627
+Z03,4,Persistent rebound candidate — monitor,9446,850.14,5.1816
+Z03,5,Rebound candidate — track,228,20.52,0.1251
+Z03,6,Other consistent baseline — routine scan,101263,9113.67,55.5478

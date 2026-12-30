@@ -1,0 +1,11 @@
+code,class_name,color
+0,No qualifying NBR loss; variable or unresolved,#b8b3a9
+1,Low observed variability; no qualifying NBR loss,#427b66
+2,Loss not corroborated by supporting indices,#dfb469
+3,Corroborated loss; no qualifying NBR rebound,#bf654c
+4,Corroborated loss; rebound not corroborated,#e3a04e
+5,Corroborated rebound candidate,#65a9aa
+6,Persistent rebound candidate,#227c80
+7,Later qualifying NBR loss after corroborated primary,#835f80
+8,Insufficient evidence / technical review,#687282
+9,Small event-class patch; review,#c3a9d2

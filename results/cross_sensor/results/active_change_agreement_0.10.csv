@@ -1,0 +1,3 @@
+metric,threshold,eligible,agreement,both_stable,either_active_n,either_active_agree_n,either_active_agreement,either_active_weighted_agreement,both_active_n,both_active_agree_n,both_active_agreement
+nbr,0.1,470,416,292,178,124,0.6966292134831461,0.7763361576924278,127,124,0.9763779527559056
+ndvi,0.1,467,407,299,168,108,0.6428571428571429,0.679533611038236,110,108,0.9818181818181818

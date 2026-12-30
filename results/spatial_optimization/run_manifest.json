@@ -1,0 +1,48 @@
+{
+  "grid_cells": 2017,
+  "candidate_cells": 1149,
+  "decline_pixels": 93347,
+  "raw_components": 2382,
+  "hotspot_minimum_pixels": 25,
+  "hotspot_count": 179,
+  "retained_hotspot_area_ha": 7630.11,
+  "reachable_hotspots": 179,
+  "overlap_minimum_pixels": 9,
+  "capacity_budgets": [
+    25,
+    50,
+    100
+  ],
+  "area_retention": 0.9,
+  "vector_geometry_valid": true,
+  "vector_raster_area_closure": true,
+  "all_stage1_optimal": true,
+  "all_stage2_optimal": true,
+  "hotspot_sensitivity": [
+    {
+      "min_pixels": 4,
+      "hotspot_count": 931,
+      "ha": 8195.4
+    },
+    {
+      "min_pixels": 9,
+      "hotspot_count": 442,
+      "ha": 7957.8
+    },
+    {
+      "min_pixels": 25,
+      "hotspot_count": 179,
+      "ha": 7630.11
+    },
+    {
+      "min_pixels": 40,
+      "hotspot_count": 118,
+      "ha": 7459.74
+    },
+    {
+      "min_pixels": 100,
+      "hotspot_count": 55,
+      "ha": 7113.69
+    }
+  ]
+}

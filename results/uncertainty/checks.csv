@@ -1,0 +1,399 @@
+check,error_count,status
+Q1 NW dimensions and grid,0,PASS
+Q1 NW AOI_SUPPORT schema,0,PASS
+Q1 NW VALID_YEARS_GE1 schema,0,PASS
+Q1 NW VALID_YEARS_GE3 schema,0,PASS
+Q1 NW VALID_YEARS_GE5 schema,0,PASS
+Q1 NW FIT_OK schema,0,PASS
+Q1 NW N_VERT schema,0,PASS
+Q1 NW RMSE_X10000 schema,0,PASS
+Q1 NW VYEAR_1 schema,0,PASS
+Q1 NW VYEAR_2 schema,0,PASS
+Q1 NW VYEAR_3 schema,0,PASS
+Q1 NW VYEAR_4 schema,0,PASS
+Q1 NW VYEAR_5 schema,0,PASS
+Q1 NW VYEAR_6 schema,0,PASS
+Q1 NW VYEAR_7 schema,0,PASS
+Q1 NW VNBR_1 schema,0,PASS
+Q1 NW VNBR_2 schema,0,PASS
+Q1 NW VNBR_3 schema,0,PASS
+Q1 NW VNBR_4 schema,0,PASS
+Q1 NW VNBR_5 schema,0,PASS
+Q1 NW VNBR_6 schema,0,PASS
+Q1 NW VNBR_7 schema,0,PASS
+Q1 NE dimensions and grid,0,PASS
+Q1 NE AOI_SUPPORT schema,0,PASS
+Q1 NE VALID_YEARS_GE1 schema,0,PASS
+Q1 NE VALID_YEARS_GE3 schema,0,PASS
+Q1 NE VALID_YEARS_GE5 schema,0,PASS
+Q1 NE FIT_OK schema,0,PASS
+Q1 NE N_VERT schema,0,PASS
+Q1 NE RMSE_X10000 schema,0,PASS
+Q1 NE VYEAR_1 schema,0,PASS
+Q1 NE VYEAR_2 schema,0,PASS
+Q1 NE VYEAR_3 schema,0,PASS
+Q1 NE VYEAR_4 schema,0,PASS
+Q1 NE VYEAR_5 schema,0,PASS
+Q1 NE VYEAR_6 schema,0,PASS
+Q1 NE VYEAR_7 schema,0,PASS
+Q1 NE VNBR_1 schema,0,PASS
+Q1 NE VNBR_2 schema,0,PASS
+Q1 NE VNBR_3 schema,0,PASS
+Q1 NE VNBR_4 schema,0,PASS
+Q1 NE VNBR_5 schema,0,PASS
+Q1 NE VNBR_6 schema,0,PASS
+Q1 NE VNBR_7 schema,0,PASS
+Q1 SW dimensions and grid,0,PASS
+Q1 SW AOI_SUPPORT schema,0,PASS
+Q1 SW VALID_YEARS_GE1 schema,0,PASS
+Q1 SW VALID_YEARS_GE3 schema,0,PASS
+Q1 SW VALID_YEARS_GE5 schema,0,PASS
+Q1 SW FIT_OK schema,0,PASS
+Q1 SW N_VERT schema,0,PASS
+Q1 SW RMSE_X10000 schema,0,PASS
+Q1 SW VYEAR_1 schema,0,PASS
+Q1 SW VYEAR_2 schema,0,PASS
+Q1 SW VYEAR_3 schema,0,PASS
+Q1 SW VYEAR_4 schema,0,PASS
+Q1 SW VYEAR_5 schema,0,PASS
+Q1 SW VYEAR_6 schema,0,PASS
+Q1 SW VYEAR_7 schema,0,PASS
+Q1 SW VNBR_1 schema,0,PASS
+Q1 SW VNBR_2 schema,0,PASS
+Q1 SW VNBR_3 schema,0,PASS
+Q1 SW VNBR_4 schema,0,PASS
+Q1 SW VNBR_5 schema,0,PASS
+Q1 SW VNBR_6 schema,0,PASS
+Q1 SW VNBR_7 schema,0,PASS
+Q1 SE dimensions and grid,0,PASS
+Q1 SE AOI_SUPPORT schema,0,PASS
+Q1 SE VALID_YEARS_GE1 schema,0,PASS
+Q1 SE VALID_YEARS_GE3 schema,0,PASS
+Q1 SE VALID_YEARS_GE5 schema,0,PASS
+Q1 SE FIT_OK schema,0,PASS
+Q1 SE N_VERT schema,0,PASS
+Q1 SE RMSE_X10000 schema,0,PASS
+Q1 SE VYEAR_1 schema,0,PASS
+Q1 SE VYEAR_2 schema,0,PASS
+Q1 SE VYEAR_3 schema,0,PASS
+Q1 SE VYEAR_4 schema,0,PASS
+Q1 SE VYEAR_5 schema,0,PASS
+Q1 SE VYEAR_6 schema,0,PASS
+Q1 SE VYEAR_7 schema,0,PASS
+Q1 SE VNBR_1 schema,0,PASS
+Q1 SE VNBR_2 schema,0,PASS
+Q1 SE VNBR_3 schema,0,PASS
+Q1 SE VNBR_4 schema,0,PASS
+Q1 SE VNBR_5 schema,0,PASS
+Q1 SE VNBR_6 schema,0,PASS
+Q1 SE VNBR_7 schema,0,PASS
+Q1 occupancy,0,PASS
+Q1 support,0,PASS
+Q1 fit domain,0,PASS
+Q1 exterior nodata,0,PASS
+Q1 valid year count GE1,0,PASS
+Q1 valid year count GE3,0,PASS
+Q1 valid year count GE5,0,PASS
+Q1 fit eligibility,0,PASS
+Q1 vertex count domain,0,PASS
+Q1 first vertex,0,PASS
+Q1 last vertex,0,PASS
+Q1 RMSE valid,0,PASS
+Q1 vertex 1 active validity,0,PASS
+Q1 vertex 1 padded nodata,0,PASS
+Q1 vertex 2 active validity,0,PASS
+Q1 vertex 2 padded nodata,0,PASS
+Q1 vertex 2 chronological,0,PASS
+Q1 vertex 3 active validity,0,PASS
+Q1 vertex 3 padded nodata,0,PASS
+Q1 vertex 3 chronological,0,PASS
+Q1 vertex 4 active validity,0,PASS
+Q1 vertex 4 padded nodata,0,PASS
+Q1 vertex 4 chronological,0,PASS
+Q1 vertex 5 active validity,0,PASS
+Q1 vertex 5 padded nodata,0,PASS
+Q1 vertex 5 chronological,0,PASS
+Q1 vertex 6 active validity,0,PASS
+Q1 vertex 6 padded nodata,0,PASS
+Q1 vertex 6 chronological,0,PASS
+Q1 vertex 7 active validity,0,PASS
+Q1 vertex 7 padded nodata,0,PASS
+Q1 vertex 7 chronological,0,PASS
+Q1 own observations reconstructed,0,PASS
+Q1 class closure,0,PASS
+Q1 no rebound without paired event,0,PASS
+Q3 NW dimensions and grid,0,PASS
+Q3 NW AOI_SUPPORT schema,0,PASS
+Q3 NW VALID_YEARS_GE1 schema,0,PASS
+Q3 NW VALID_YEARS_GE3 schema,0,PASS
+Q3 NW VALID_YEARS_GE5 schema,0,PASS
+Q3 NW FIT_OK schema,0,PASS
+Q3 NW N_VERT schema,0,PASS
+Q3 NW RMSE_X10000 schema,0,PASS
+Q3 NW VYEAR_1 schema,0,PASS
+Q3 NW VYEAR_2 schema,0,PASS
+Q3 NW VYEAR_3 schema,0,PASS
+Q3 NW VYEAR_4 schema,0,PASS
+Q3 NW VYEAR_5 schema,0,PASS
+Q3 NW VYEAR_6 schema,0,PASS
+Q3 NW VYEAR_7 schema,0,PASS
+Q3 NW VNBR_1 schema,0,PASS
+Q3 NW VNBR_2 schema,0,PASS
+Q3 NW VNBR_3 schema,0,PASS
+Q3 NW VNBR_4 schema,0,PASS
+Q3 NW VNBR_5 schema,0,PASS
+Q3 NW VNBR_6 schema,0,PASS
+Q3 NW VNBR_7 schema,0,PASS
+Q3 NE dimensions and grid,0,PASS
+Q3 NE AOI_SUPPORT schema,0,PASS
+Q3 NE VALID_YEARS_GE1 schema,0,PASS
+Q3 NE VALID_YEARS_GE3 schema,0,PASS
+Q3 NE VALID_YEARS_GE5 schema,0,PASS
+Q3 NE FIT_OK schema,0,PASS
+Q3 NE N_VERT schema,0,PASS
+Q3 NE RMSE_X10000 schema,0,PASS
+Q3 NE VYEAR_1 schema,0,PASS
+Q3 NE VYEAR_2 schema,0,PASS
+Q3 NE VYEAR_3 schema,0,PASS
+Q3 NE VYEAR_4 schema,0,PASS
+Q3 NE VYEAR_5 schema,0,PASS
+Q3 NE VYEAR_6 schema,0,PASS
+Q3 NE VYEAR_7 schema,0,PASS
+Q3 NE VNBR_1 schema,0,PASS
+Q3 NE VNBR_2 schema,0,PASS
+Q3 NE VNBR_3 schema,0,PASS
+Q3 NE VNBR_4 schema,0,PASS
+Q3 NE VNBR_5 schema,0,PASS
+Q3 NE VNBR_6 schema,0,PASS
+Q3 NE VNBR_7 schema,0,PASS
+Q3 SW dimensions and grid,0,PASS
+Q3 SW AOI_SUPPORT schema,0,PASS
+Q3 SW VALID_YEARS_GE1 schema,0,PASS
+Q3 SW VALID_YEARS_GE3 schema,0,PASS
+Q3 SW VALID_YEARS_GE5 schema,0,PASS
+Q3 SW FIT_OK schema,0,PASS
+Q3 SW N_VERT schema,0,PASS
+Q3 SW RMSE_X10000 schema,0,PASS
+Q3 SW VYEAR_1 schema,0,PASS
+Q3 SW VYEAR_2 schema,0,PASS
+Q3 SW VYEAR_3 schema,0,PASS
+Q3 SW VYEAR_4 schema,0,PASS
+Q3 SW VYEAR_5 schema,0,PASS
+Q3 SW VYEAR_6 schema,0,PASS
+Q3 SW VYEAR_7 schema,0,PASS
+Q3 SW VNBR_1 schema,0,PASS
+Q3 SW VNBR_2 schema,0,PASS
+Q3 SW VNBR_3 schema,0,PASS
+Q3 SW VNBR_4 schema,0,PASS
+Q3 SW VNBR_5 schema,0,PASS
+Q3 SW VNBR_6 schema,0,PASS
+Q3 SW VNBR_7 schema,0,PASS
+Q3 SE dimensions and grid,0,PASS
+Q3 SE AOI_SUPPORT schema,0,PASS
+Q3 SE VALID_YEARS_GE1 schema,0,PASS
+Q3 SE VALID_YEARS_GE3 schema,0,PASS
+Q3 SE VALID_YEARS_GE5 schema,0,PASS
+Q3 SE FIT_OK schema,0,PASS
+Q3 SE N_VERT schema,0,PASS
+Q3 SE RMSE_X10000 schema,0,PASS
+Q3 SE VYEAR_1 schema,0,PASS
+Q3 SE VYEAR_2 schema,0,PASS
+Q3 SE VYEAR_3 schema,0,PASS
+Q3 SE VYEAR_4 schema,0,PASS
+Q3 SE VYEAR_5 schema,0,PASS
+Q3 SE VYEAR_6 schema,0,PASS
+Q3 SE VYEAR_7 schema,0,PASS
+Q3 SE VNBR_1 schema,0,PASS
+Q3 SE VNBR_2 schema,0,PASS
+Q3 SE VNBR_3 schema,0,PASS
+Q3 SE VNBR_4 schema,0,PASS
+Q3 SE VNBR_5 schema,0,PASS
+Q3 SE VNBR_6 schema,0,PASS
+Q3 SE VNBR_7 schema,0,PASS
+Q3 occupancy,0,PASS
+Q3 support,0,PASS
+Q3 fit domain,0,PASS
+Q3 exterior nodata,0,PASS
+Q3 valid year count GE1,0,PASS
+Q3 valid year count GE3,0,PASS
+Q3 valid year count GE5,0,PASS
+Q3 fit eligibility,0,PASS
+Q3 vertex count domain,0,PASS
+Q3 first vertex,0,PASS
+Q3 last vertex,0,PASS
+Q3 RMSE valid,0,PASS
+Q3 vertex 1 active validity,0,PASS
+Q3 vertex 1 padded nodata,0,PASS
+Q3 vertex 2 active validity,0,PASS
+Q3 vertex 2 padded nodata,0,PASS
+Q3 vertex 2 chronological,0,PASS
+Q3 vertex 3 active validity,0,PASS
+Q3 vertex 3 padded nodata,0,PASS
+Q3 vertex 3 chronological,0,PASS
+Q3 vertex 4 active validity,0,PASS
+Q3 vertex 4 padded nodata,0,PASS
+Q3 vertex 4 chronological,0,PASS
+Q3 vertex 5 active validity,0,PASS
+Q3 vertex 5 padded nodata,0,PASS
+Q3 vertex 5 chronological,0,PASS
+Q3 vertex 6 active validity,0,PASS
+Q3 vertex 6 padded nodata,0,PASS
+Q3 vertex 6 chronological,0,PASS
+Q3 vertex 7 active validity,0,PASS
+Q3 vertex 7 padded nodata,0,PASS
+Q3 vertex 7 chronological,0,PASS
+Q3 own observations reconstructed,0,PASS
+Q3 class closure,0,PASS
+Q3 no rebound without paired event,0,PASS
+Q5 NW dimensions and grid,0,PASS
+Q5 NW AOI_SUPPORT schema,0,PASS
+Q5 NW VALID_YEARS_GE1 schema,0,PASS
+Q5 NW VALID_YEARS_GE3 schema,0,PASS
+Q5 NW VALID_YEARS_GE5 schema,0,PASS
+Q5 NW FIT_OK schema,0,PASS
+Q5 NW N_VERT schema,0,PASS
+Q5 NW RMSE_X10000 schema,0,PASS
+Q5 NW VYEAR_1 schema,0,PASS
+Q5 NW VYEAR_2 schema,0,PASS
+Q5 NW VYEAR_3 schema,0,PASS
+Q5 NW VYEAR_4 schema,0,PASS
+Q5 NW VYEAR_5 schema,0,PASS
+Q5 NW VYEAR_6 schema,0,PASS
+Q5 NW VYEAR_7 schema,0,PASS
+Q5 NW VNBR_1 schema,0,PASS
+Q5 NW VNBR_2 schema,0,PASS
+Q5 NW VNBR_3 schema,0,PASS
+Q5 NW VNBR_4 schema,0,PASS
+Q5 NW VNBR_5 schema,0,PASS
+Q5 NW VNBR_6 schema,0,PASS
+Q5 NW VNBR_7 schema,0,PASS
+Q5 NE dimensions and grid,0,PASS
+Q5 NE AOI_SUPPORT schema,0,PASS
+Q5 NE VALID_YEARS_GE1 schema,0,PASS
+Q5 NE VALID_YEARS_GE3 schema,0,PASS
+Q5 NE VALID_YEARS_GE5 schema,0,PASS
+Q5 NE FIT_OK schema,0,PASS
+Q5 NE N_VERT schema,0,PASS
+Q5 NE RMSE_X10000 schema,0,PASS
+Q5 NE VYEAR_1 schema,0,PASS
+Q5 NE VYEAR_2 schema,0,PASS
+Q5 NE VYEAR_3 schema,0,PASS
+Q5 NE VYEAR_4 schema,0,PASS
+Q5 NE VYEAR_5 schema,0,PASS
+Q5 NE VYEAR_6 schema,0,PASS
+Q5 NE VYEAR_7 schema,0,PASS
+Q5 NE VNBR_1 schema,0,PASS
+Q5 NE VNBR_2 schema,0,PASS
+Q5 NE VNBR_3 schema,0,PASS
+Q5 NE VNBR_4 schema,0,PASS
+Q5 NE VNBR_5 schema,0,PASS
+Q5 NE VNBR_6 schema,0,PASS
+Q5 NE VNBR_7 schema,0,PASS
+Q5 SW dimensions and grid,0,PASS
+Q5 SW AOI_SUPPORT schema,0,PASS
+Q5 SW VALID_YEARS_GE1 schema,0,PASS
+Q5 SW VALID_YEARS_GE3 schema,0,PASS
+Q5 SW VALID_YEARS_GE5 schema,0,PASS
+Q5 SW FIT_OK schema,0,PASS
+Q5 SW N_VERT schema,0,PASS
+Q5 SW RMSE_X10000 schema,0,PASS
+Q5 SW VYEAR_1 schema,0,PASS
+Q5 SW VYEAR_2 schema,0,PASS
+Q5 SW VYEAR_3 schema,0,PASS
+Q5 SW VYEAR_4 schema,0,PASS
+Q5 SW VYEAR_5 schema,0,PASS
+Q5 SW VYEAR_6 schema,0,PASS
+Q5 SW VYEAR_7 schema,0,PASS
+Q5 SW VNBR_1 schema,0,PASS
+Q5 SW VNBR_2 schema,0,PASS
+Q5 SW VNBR_3 schema,0,PASS
+Q5 SW VNBR_4 schema,0,PASS
+Q5 SW VNBR_5 schema,0,PASS
+Q5 SW VNBR_6 schema,0,PASS
+Q5 SW VNBR_7 schema,0,PASS
+Q5 SE dimensions and grid,0,PASS
+Q5 SE AOI_SUPPORT schema,0,PASS
+Q5 SE VALID_YEARS_GE1 schema,0,PASS
+Q5 SE VALID_YEARS_GE3 schema,0,PASS
+Q5 SE VALID_YEARS_GE5 schema,0,PASS
+Q5 SE FIT_OK schema,0,PASS
+Q5 SE N_VERT schema,0,PASS
+Q5 SE RMSE_X10000 schema,0,PASS
+Q5 SE VYEAR_1 schema,0,PASS
+Q5 SE VYEAR_2 schema,0,PASS
+Q5 SE VYEAR_3 schema,0,PASS
+Q5 SE VYEAR_4 schema,0,PASS
+Q5 SE VYEAR_5 schema,0,PASS
+Q5 SE VYEAR_6 schema,0,PASS
+Q5 SE VYEAR_7 schema,0,PASS
+Q5 SE VNBR_1 schema,0,PASS
+Q5 SE VNBR_2 schema,0,PASS
+Q5 SE VNBR_3 schema,0,PASS
+Q5 SE VNBR_4 schema,0,PASS
+Q5 SE VNBR_5 schema,0,PASS
+Q5 SE VNBR_6 schema,0,PASS
+Q5 SE VNBR_7 schema,0,PASS
+Q5 occupancy,0,PASS
+Q5 support,0,PASS
+Q5 fit domain,0,PASS
+Q5 exterior nodata,0,PASS
+Q5 valid year count GE1,0,PASS
+Q5 valid year count GE3,0,PASS
+Q5 valid year count GE5,0,PASS
+Q5 fit eligibility,0,PASS
+Q5 vertex count domain,0,PASS
+Q5 first vertex,0,PASS
+Q5 last vertex,0,PASS
+Q5 RMSE valid,0,PASS
+Q5 vertex 1 active validity,0,PASS
+Q5 vertex 1 padded nodata,0,PASS
+Q5 vertex 2 active validity,0,PASS
+Q5 vertex 2 padded nodata,0,PASS
+Q5 vertex 2 chronological,0,PASS
+Q5 vertex 3 active validity,0,PASS
+Q5 vertex 3 padded nodata,0,PASS
+Q5 vertex 3 chronological,0,PASS
+Q5 vertex 4 active validity,0,PASS
+Q5 vertex 4 padded nodata,0,PASS
+Q5 vertex 4 chronological,0,PASS
+Q5 vertex 5 active validity,0,PASS
+Q5 vertex 5 padded nodata,0,PASS
+Q5 vertex 5 chronological,0,PASS
+Q5 vertex 6 active validity,0,PASS
+Q5 vertex 6 padded nodata,0,PASS
+Q5 vertex 6 chronological,0,PASS
+Q5 vertex 7 active validity,0,PASS
+Q5 vertex 7 padded nodata,0,PASS
+Q5 vertex 7 chronological,0,PASS
+Q5 own observations reconstructed,0,PASS
+Q5 class closure,0,PASS
+Q5 no rebound without paired event,0,PASS
+Q3 event loss reproducibility,0,PASS
+Q3 event pair reproducibility,0,PASS
+Q3 MMU rebound reproducibility,0,PASS
+Q3 MMU persistent reproducibility,0,PASS
+output roundtrip Q1_CLASS_RAW,0,PASS
+output roundtrip Q1_CLASS_MMU9,0,PASS
+output roundtrip Q1_COMMON_RMSE,0,PASS
+output roundtrip Q1_EVAL_YEARS,0,PASS
+output roundtrip Q3_CLASS_RAW,0,PASS
+output roundtrip Q3_CLASS_MMU9,0,PASS
+output roundtrip Q3_COMMON_RMSE,0,PASS
+output roundtrip Q3_EVAL_YEARS,0,PASS
+output roundtrip Q5_CLASS_RAW,0,PASS
+output roundtrip Q5_CLASS_MMU9,0,PASS
+output roundtrip Q5_COMMON_RMSE,0,PASS
+output roundtrip Q5_EVAL_YEARS,0,PASS
+output roundtrip MODEL_COUNT,0,PASS
+output roundtrip LOSS_MODEL_COUNT,0,PASS
+output roundtrip PAIRED_MODEL_COUNT,0,PASS
+output roundtrip MMU_REBOUND_MODEL_COUNT,0,PASS
+output roundtrip PERSISTENT_MODEL_COUNT,0,PASS
+output roundtrip CLASS_RAW_AGREE_ALL3,0,PASS
+output roundtrip CLASS_MMU_AGREE_ALL3,0,PASS
+output roundtrip COMMON_Q3_YEARS,0,PASS
+output roundtrip LOSS_START_RANGE_YR,0,PASS
+output roundtrip LOSS_TROUGH_RANGE_YR,0,PASS
+output roundtrip LOSS_MAG_RANGE_NBR,0,PASS
+output roundtrip REBOUND_PEAK_RANGE_YR,0,PASS
+output roundtrip REBOUND_GAIN_RANGE_NBR,0,PASS

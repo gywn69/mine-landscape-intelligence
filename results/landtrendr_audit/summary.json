@@ -1,0 +1,18 @@
+{
+  "outside_range_pixels": 81,
+  "rmse_ee_zero_pixels": 17772,
+  "rmse_ee_zero_emp_gt_001_pixels": 17770,
+  "rmse_ee_zero_emp_median": 0.03726140300699336,
+  "rmse_ee_zero_emp_max": 0.27648227640604134,
+  "fitted_vertex_min": -0.7022,
+  "fitted_vertex_max": 1.1365,
+  "checks": 171,
+  "failed": 0,
+  "support": 773806,
+  "fit": 773806,
+  "eligible": 773806,
+  "fitted_vertex_values_outside_physical_nbr_range": 81,
+  "total_active_vertices": 3064627,
+  "reported_rmse_min": 0.0,
+  "reported_rmse_max": 0.3108
+}

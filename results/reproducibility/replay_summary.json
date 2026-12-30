@@ -1,0 +1,6 @@
+{
+  "check_count": 32,
+  "passed": 32,
+  "failed": 0,
+  "scope": "Local replay using archived GEE exports; no new GEE run. Full one-command core replay with newly calculated Phase31 outputs. Figures and reference field truth not in this comparison."
+}

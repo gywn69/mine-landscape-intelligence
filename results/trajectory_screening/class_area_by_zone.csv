@@ -1,0 +1,101 @@
+zone,mode,code,class_name,pixels,area_ha,pct_zone
+Z00,raw,0,No qualifying NBR loss; variable or unresolved,155147,13963.23,20.0971521467386
+Z00,raw,1,Low observed variability; no qualifying NBR loss,142302,12807.18,18.433259713595472
+Z00,raw,2,Loss not corroborated by supporting indices,37286,3355.74,4.829886591060707
+Z00,raw,3,Corroborated loss; no qualifying NBR rebound,131188,11806.92,16.993594435125036
+Z00,raw,4,Corroborated loss; rebound not corroborated,54196,4877.639999999999,7.020343659527064
+Z00,raw,5,Corroborated rebound candidate,64789,5831.01,8.392520580063085
+Z00,raw,6,Persistent rebound candidate,132259,11903.31,17.13232770066776
+Z00,raw,7,Later qualifying NBR loss after corroborated primary,33764,3038.7599999999998,4.37366010997623
+Z00,raw,8,Insufficient evidence / technical review,21054,1894.86,2.7272550632460475
+Z00,raw,9,Small event-class patch; review,0,0.0,0.0
+Z00,MMU9,0,No qualifying NBR loss; variable or unresolved,155147,13963.23,20.0971521467386
+Z00,MMU9,1,Low observed variability; no qualifying NBR loss,142302,12807.18,18.433259713595472
+Z00,MMU9,2,Loss not corroborated by supporting indices,14621,1315.8899999999999,1.8939487166201416
+Z00,MMU9,3,Corroborated loss; no qualifying NBR rebound,118590,10673.1,15.361697442307817
+Z00,MMU9,4,Corroborated loss; rebound not corroborated,29698,2672.8199999999997,3.8469659384573536
+Z00,MMU9,5,Corroborated rebound candidate,45629,4106.61,5.9106070713809205
+Z00,MMU9,6,Persistent rebound candidate,120014,10801.26,15.54615698491551
+Z00,MMU9,7,Later qualifying NBR loss after corroborated primary,17971,1617.3899999999999,2.3278949720525657
+Z00,MMU9,8,Insufficient evidence / technical review,21054,1894.86,2.7272550632460475
+Z00,MMU9,9,Small event-class patch; review,106959,9626.31,13.85506195068557
+Z01,raw,0,No qualifying NBR loss; variable or unresolved,13744,1236.96,5.8608558452911454
+Z01,raw,1,Low observed variability; no qualifying NBR loss,6203,558.27,2.645146158930513
+Z01,raw,2,Loss not corroborated by supporting indices,7410,666.9,3.1598473380098504
+Z01,raw,3,Corroborated loss; no qualifying NBR rebound,32675,2940.75,13.933604827189185
+Z01,raw,4,Corroborated loss; rebound not corroborated,19885,1789.6499999999999,8.479563335536556
+Z01,raw,5,Corroborated rebound candidate,40752,3667.68,17.377881068633933
+Z01,raw,6,Persistent rebound candidate,73354,6601.86,31.280356495597108
+Z01,raw,7,Later qualifying NBR loss after corroborated primary,21198,1907.82,9.039466109464618
+Z01,raw,8,Insufficient evidence / technical review,19284,1735.56,8.223278821347092
+Z01,raw,9,Small event-class patch; review,0,0.0,0.0
+Z01,MMU9,0,No qualifying NBR loss; variable or unresolved,13744,1236.96,5.8608558452911454
+Z01,MMU9,1,Low observed variability; no qualifying NBR loss,6203,558.27,2.645146158930513
+Z01,MMU9,2,Loss not corroborated by supporting indices,4120,370.8,1.7568921771390802
+Z01,MMU9,3,Corroborated loss; no qualifying NBR rebound,27374,2463.66,11.673098654612907
+Z01,MMU9,4,Corroborated loss; rebound not corroborated,12826,1154.34,5.469392976695593
+Z01,MMU9,5,Corroborated rebound candidate,33453,3010.77,14.265367476173216
+Z01,MMU9,6,Persistent rebound candidate,70511,6345.99,30.068015607343128
+Z01,MMU9,7,Later qualifying NBR loss after corroborated primary,13705,1233.45,5.844225069827935
+Z01,MMU9,8,Insufficient evidence / technical review,19284,1735.56,8.223278821347092
+Z01,MMU9,9,Small event-class patch; review,33285,2995.65,14.19372721263939
+Z02,raw,0,No qualifying NBR loss; variable or unresolved,76516,6886.44,21.542819013404433
+Z02,raw,1,Low observed variability; no qualifying NBR loss,88506,7965.54,24.91856264833986
+Z02,raw,2,Loss not corroborated by supporting indices,15263,1373.6699999999998,4.2972456296930295
+Z02,raw,3,Corroborated loss; no qualifying NBR rebound,85714,7714.259999999999,24.13248456420811
+Z02,raw,4,Corroborated loss; rebound not corroborated,21565,1940.85,6.071552250824228
+Z02,raw,5,Corroborated rebound candidate,18523,1667.07,5.215087518758041
+Z02,raw,6,Persistent rebound candidate,37398,3365.8199999999997,10.529279437807766
+Z02,raw,7,Later qualifying NBR loss after corroborated primary,10035,903.15,2.825320048088158
+Z02,raw,8,Insufficient evidence / technical review,1661,149.48999999999998,0.46764888887637573
+Z02,raw,9,Small event-class patch; review,0,0.0,0.0
+Z02,MMU9,0,No qualifying NBR loss; variable or unresolved,76516,6886.44,21.542819013404433
+Z02,MMU9,1,Low observed variability; no qualifying NBR loss,88506,7965.54,24.91856264833986
+Z02,MMU9,2,Loss not corroborated by supporting indices,5149,463.40999999999997,1.449683400857591
+Z02,MMU9,3,Corroborated loss; no qualifying NBR rebound,81238,7311.42,22.872282019590013
+Z02,MMU9,4,Corroborated loss; rebound not corroborated,10757,968.13,3.0285966873228016
+Z02,MMU9,5,Corroborated rebound candidate,11064,995.76,3.115031490986286
+Z02,MMU9,6,Persistent rebound candidate,32388,2914.92,9.11873101320172
+Z02,MMU9,7,Later qualifying NBR loss after corroborated primary,3973,357.57,1.1185846089740161
+Z02,MMU9,8,Insufficient evidence / technical review,1661,149.48999999999998,0.46764888887637573
+Z02,MMU9,9,Small event-class patch; review,43929,3953.6099999999997,12.368060228446904
+Z03,raw,0,No qualifying NBR loss; variable or unresolved,64887,5839.83,35.59372240111026
+Z03,raw,1,Low observed variability; no qualifying NBR loss,47593,4283.37,26.107109748270698
+Z03,raw,2,Loss not corroborated by supporting indices,14613,1315.1699999999998,8.015951815424112
+Z03,raw,3,Corroborated loss; no qualifying NBR rebound,12799,1151.9099999999999,7.020883274181427
+Z03,raw,4,Corroborated loss; rebound not corroborated,12746,1147.1399999999999,6.991810158037071
+Z03,raw,5,Corroborated rebound candidate,5514,496.26,3.0247011777354786
+Z03,raw,6,Persistent rebound candidate,21507,1935.6299999999999,11.79765111163528
+Z03,raw,7,Later qualifying NBR loss after corroborated primary,2531,227.79,1.3883784332333144
+Z03,raw,8,Insufficient evidence / technical review,109,9.81,0.059791880372355305
+Z03,raw,9,Small event-class patch; review,0,0.0,0.0
+Z03,MMU9,0,No qualifying NBR loss; variable or unresolved,64887,5839.83,35.59372240111026
+Z03,MMU9,1,Low observed variability; no qualifying NBR loss,47593,4283.37,26.107109748270698
+Z03,MMU9,2,Loss not corroborated by supporting indices,5352,481.68,2.9358361812187668
+Z03,MMU9,3,Corroborated loss; no qualifying NBR rebound,9978,898.02,5.4734255261959746
+Z03,MMU9,4,Corroborated loss; rebound not corroborated,6115,550.35,3.3543793438252543
+Z03,MMU9,5,Corroborated rebound candidate,1112,100.08,0.6099868896702669
+Z03,MMU9,6,Persistent rebound candidate,17115,1540.35,9.388422317182211
+Z03,MMU9,7,Later qualifying NBR loss after corroborated primary,293,26.369999999999997,0.16072496283578078
+Z03,MMU9,8,Insufficient evidence / technical review,109,9.81,0.059791880372355305
+Z03,MMU9,9,Small event-class patch; review,29745,2677.0499999999997,16.31660074931843
+SUPPORT,raw,0,No qualifying NBR loss; variable or unresolved,155718,14014.619999999999,20.123648563076532
+SUPPORT,raw,1,Low observed variability; no qualifying NBR loss,142725,12845.25,18.44454553208427
+SUPPORT,raw,2,Loss not corroborated by supporting indices,37418,3367.62,4.835578943559497
+SUPPORT,raw,3,Corroborated loss; no qualifying NBR rebound,131325,11819.25,16.971308053956676
+SUPPORT,raw,4,Corroborated loss; rebound not corroborated,54322,4888.98,7.02010581463571
+SUPPORT,raw,5,Corroborated rebound candidate,64892,5840.28,8.386081265846995
+SUPPORT,raw,6,Persistent rebound candidate,132545,11929.05,17.128970310387874
+SUPPORT,raw,7,Later qualifying NBR loss after corroborated primary,33799,3041.91,4.3678906599328515
+SUPPORT,raw,8,Insufficient evidence / technical review,21062,1895.58,2.7218708565195926
+SUPPORT,raw,9,Small event-class patch; review,0,0.0,0.0
+SUPPORT,MMU9,0,No qualifying NBR loss; variable or unresolved,155718,14014.619999999999,20.123648563076532
+SUPPORT,MMU9,1,Low observed variability; no qualifying NBR loss,142725,12845.25,18.44454553208427
+SUPPORT,MMU9,2,Loss not corroborated by supporting indices,14651,1318.59,1.8933686221094177
+SUPPORT,MMU9,3,Corroborated loss; no qualifying NBR rebound,118679,10681.109999999999,15.337048304096893
+SUPPORT,MMU9,4,Corroborated loss; rebound not corroborated,29747,2677.23,3.8442451984089034
+SUPPORT,MMU9,5,Corroborated rebound candidate,45687,4111.83,5.904193040632924
+SUPPORT,MMU9,6,Persistent rebound candidate,120219,10819.71,15.536064595001848
+SUPPORT,MMU9,7,Later qualifying NBR loss after corroborated primary,17971,1617.3899999999999,2.3224167297746465
+SUPPORT,MMU9,8,Insufficient evidence / technical review,21062,1895.58,2.7218708565195926
+SUPPORT,MMU9,9,Small event-class patch; review,107347,9661.23,13.872598558294973

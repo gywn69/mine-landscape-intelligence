@@ -1,0 +1,817 @@
+check,error_count,status
+M01_Phase13_Spectral_Cube_2000_2003.tif grid,0,PASS
+M01_Phase13_Spectral_Cube_2000_2003.tif band count,0,PASS
+2000 NBR schema,0,PASS
+2000 NDVI schema,0,PASS
+2000 NDMI schema,0,PASS
+2000 BSI schema,0,PASS
+2000 EVI schema,0,PASS
+2000 NOBS_NBR schema,0,PASS
+2000 NOBS_NDVI schema,0,PASS
+2000 NOBS_NDMI schema,0,PASS
+2000 NOBS_BSI schema,0,PASS
+2000 NOBS_EVI schema,0,PASS
+2000 NOBS_COMMON schema,0,PASS
+2000 support consistent,0,PASS
+2000 Z00 pixel centers supported,0,PASS
+2000 NBR spectral range,0,PASS
+2000 NBR count range,0,PASS
+2000 NBR mask matches count,0,PASS
+2000 NDVI spectral range,0,PASS
+2000 NDVI count range,0,PASS
+2000 NDVI mask matches count,0,PASS
+2000 NDMI spectral range,0,PASS
+2000 NDMI count range,0,PASS
+2000 NDMI mask matches count,0,PASS
+2000 BSI spectral range,0,PASS
+2000 BSI count range,0,PASS
+2000 BSI mask matches count,0,PASS
+2000 EVI spectral range,0,PASS
+2000 EVI count range,0,PASS
+2000 EVI mask matches count,0,PASS
+2000 common count range,0,PASS
+2001 NBR schema,0,PASS
+2001 NDVI schema,0,PASS
+2001 NDMI schema,0,PASS
+2001 BSI schema,0,PASS
+2001 EVI schema,0,PASS
+2001 NOBS_NBR schema,0,PASS
+2001 NOBS_NDVI schema,0,PASS
+2001 NOBS_NDMI schema,0,PASS
+2001 NOBS_BSI schema,0,PASS
+2001 NOBS_EVI schema,0,PASS
+2001 NOBS_COMMON schema,0,PASS
+2001 support consistent,0,PASS
+2001 Z00 pixel centers supported,0,PASS
+2001 NBR spectral range,0,PASS
+2001 NBR count range,0,PASS
+2001 NBR mask matches count,0,PASS
+2001 NDVI spectral range,0,PASS
+2001 NDVI count range,0,PASS
+2001 NDVI mask matches count,0,PASS
+2001 NDMI spectral range,0,PASS
+2001 NDMI count range,0,PASS
+2001 NDMI mask matches count,0,PASS
+2001 BSI spectral range,0,PASS
+2001 BSI count range,0,PASS
+2001 BSI mask matches count,0,PASS
+2001 EVI spectral range,0,PASS
+2001 EVI count range,0,PASS
+2001 EVI mask matches count,0,PASS
+2001 common count range,0,PASS
+2002 NBR schema,0,PASS
+2002 NDVI schema,0,PASS
+2002 NDMI schema,0,PASS
+2002 BSI schema,0,PASS
+2002 EVI schema,0,PASS
+2002 NOBS_NBR schema,0,PASS
+2002 NOBS_NDVI schema,0,PASS
+2002 NOBS_NDMI schema,0,PASS
+2002 NOBS_BSI schema,0,PASS
+2002 NOBS_EVI schema,0,PASS
+2002 NOBS_COMMON schema,0,PASS
+2002 support consistent,0,PASS
+2002 Z00 pixel centers supported,0,PASS
+2002 NBR spectral range,0,PASS
+2002 NBR count range,0,PASS
+2002 NBR mask matches count,0,PASS
+2002 NDVI spectral range,0,PASS
+2002 NDVI count range,0,PASS
+2002 NDVI mask matches count,0,PASS
+2002 NDMI spectral range,0,PASS
+2002 NDMI count range,0,PASS
+2002 NDMI mask matches count,0,PASS
+2002 BSI spectral range,0,PASS
+2002 BSI count range,0,PASS
+2002 BSI mask matches count,0,PASS
+2002 EVI spectral range,0,PASS
+2002 EVI count range,0,PASS
+2002 EVI mask matches count,0,PASS
+2002 common count range,0,PASS
+2002 pilot grid,0,PASS
+2002 pilot NBR exact,0,PASS
+2002 pilot NDVI exact,0,PASS
+2002 pilot NDMI exact,0,PASS
+2002 pilot BSI exact,0,PASS
+2002 pilot EVI exact,0,PASS
+2002 pilot NOBS_NBR exact,0,PASS
+2002 pilot NOBS_NDVI exact,0,PASS
+2002 pilot NOBS_NDMI exact,0,PASS
+2002 pilot NOBS_BSI exact,0,PASS
+2002 pilot NOBS_EVI exact,0,PASS
+2002 pilot NOBS_COMMON exact,0,PASS
+2003 NBR schema,0,PASS
+2003 NDVI schema,0,PASS
+2003 NDMI schema,0,PASS
+2003 BSI schema,0,PASS
+2003 EVI schema,0,PASS
+2003 NOBS_NBR schema,0,PASS
+2003 NOBS_NDVI schema,0,PASS
+2003 NOBS_NDMI schema,0,PASS
+2003 NOBS_BSI schema,0,PASS
+2003 NOBS_EVI schema,0,PASS
+2003 NOBS_COMMON schema,0,PASS
+2003 support consistent,0,PASS
+2003 Z00 pixel centers supported,0,PASS
+2003 NBR spectral range,0,PASS
+2003 NBR count range,0,PASS
+2003 NBR mask matches count,0,PASS
+2003 NDVI spectral range,0,PASS
+2003 NDVI count range,0,PASS
+2003 NDVI mask matches count,0,PASS
+2003 NDMI spectral range,0,PASS
+2003 NDMI count range,0,PASS
+2003 NDMI mask matches count,0,PASS
+2003 BSI spectral range,0,PASS
+2003 BSI count range,0,PASS
+2003 BSI mask matches count,0,PASS
+2003 EVI spectral range,0,PASS
+2003 EVI count range,0,PASS
+2003 EVI mask matches count,0,PASS
+2003 common count range,0,PASS
+M01_Phase13_Spectral_Cube_2004_2007.tif grid,0,PASS
+M01_Phase13_Spectral_Cube_2004_2007.tif band count,0,PASS
+2004 NBR schema,0,PASS
+2004 NDVI schema,0,PASS
+2004 NDMI schema,0,PASS
+2004 BSI schema,0,PASS
+2004 EVI schema,0,PASS
+2004 NOBS_NBR schema,0,PASS
+2004 NOBS_NDVI schema,0,PASS
+2004 NOBS_NDMI schema,0,PASS
+2004 NOBS_BSI schema,0,PASS
+2004 NOBS_EVI schema,0,PASS
+2004 NOBS_COMMON schema,0,PASS
+2004 support consistent,0,PASS
+2004 Z00 pixel centers supported,0,PASS
+2004 NBR spectral range,0,PASS
+2004 NBR count range,0,PASS
+2004 NBR mask matches count,0,PASS
+2004 NDVI spectral range,0,PASS
+2004 NDVI count range,0,PASS
+2004 NDVI mask matches count,0,PASS
+2004 NDMI spectral range,0,PASS
+2004 NDMI count range,0,PASS
+2004 NDMI mask matches count,0,PASS
+2004 BSI spectral range,0,PASS
+2004 BSI count range,0,PASS
+2004 BSI mask matches count,0,PASS
+2004 EVI spectral range,0,PASS
+2004 EVI count range,0,PASS
+2004 EVI mask matches count,0,PASS
+2004 common count range,0,PASS
+2005 NBR schema,0,PASS
+2005 NDVI schema,0,PASS
+2005 NDMI schema,0,PASS
+2005 BSI schema,0,PASS
+2005 EVI schema,0,PASS
+2005 NOBS_NBR schema,0,PASS
+2005 NOBS_NDVI schema,0,PASS
+2005 NOBS_NDMI schema,0,PASS
+2005 NOBS_BSI schema,0,PASS
+2005 NOBS_EVI schema,0,PASS
+2005 NOBS_COMMON schema,0,PASS
+2005 support consistent,0,PASS
+2005 Z00 pixel centers supported,0,PASS
+2005 NBR spectral range,0,PASS
+2005 NBR count range,0,PASS
+2005 NBR mask matches count,0,PASS
+2005 NDVI spectral range,0,PASS
+2005 NDVI count range,0,PASS
+2005 NDVI mask matches count,0,PASS
+2005 NDMI spectral range,0,PASS
+2005 NDMI count range,0,PASS
+2005 NDMI mask matches count,0,PASS
+2005 BSI spectral range,0,PASS
+2005 BSI count range,0,PASS
+2005 BSI mask matches count,0,PASS
+2005 EVI spectral range,0,PASS
+2005 EVI count range,0,PASS
+2005 EVI mask matches count,0,PASS
+2005 common count range,0,PASS
+2006 NBR schema,0,PASS
+2006 NDVI schema,0,PASS
+2006 NDMI schema,0,PASS
+2006 BSI schema,0,PASS
+2006 EVI schema,0,PASS
+2006 NOBS_NBR schema,0,PASS
+2006 NOBS_NDVI schema,0,PASS
+2006 NOBS_NDMI schema,0,PASS
+2006 NOBS_BSI schema,0,PASS
+2006 NOBS_EVI schema,0,PASS
+2006 NOBS_COMMON schema,0,PASS
+2006 support consistent,0,PASS
+2006 Z00 pixel centers supported,0,PASS
+2006 NBR spectral range,0,PASS
+2006 NBR count range,0,PASS
+2006 NBR mask matches count,0,PASS
+2006 NDVI spectral range,0,PASS
+2006 NDVI count range,0,PASS
+2006 NDVI mask matches count,0,PASS
+2006 NDMI spectral range,0,PASS
+2006 NDMI count range,0,PASS
+2006 NDMI mask matches count,0,PASS
+2006 BSI spectral range,0,PASS
+2006 BSI count range,0,PASS
+2006 BSI mask matches count,0,PASS
+2006 EVI spectral range,0,PASS
+2006 EVI count range,0,PASS
+2006 EVI mask matches count,0,PASS
+2006 common count range,0,PASS
+2007 NBR schema,0,PASS
+2007 NDVI schema,0,PASS
+2007 NDMI schema,0,PASS
+2007 BSI schema,0,PASS
+2007 EVI schema,0,PASS
+2007 NOBS_NBR schema,0,PASS
+2007 NOBS_NDVI schema,0,PASS
+2007 NOBS_NDMI schema,0,PASS
+2007 NOBS_BSI schema,0,PASS
+2007 NOBS_EVI schema,0,PASS
+2007 NOBS_COMMON schema,0,PASS
+2007 support consistent,0,PASS
+2007 Z00 pixel centers supported,0,PASS
+2007 NBR spectral range,0,PASS
+2007 NBR count range,0,PASS
+2007 NBR mask matches count,0,PASS
+2007 NDVI spectral range,0,PASS
+2007 NDVI count range,0,PASS
+2007 NDVI mask matches count,0,PASS
+2007 NDMI spectral range,0,PASS
+2007 NDMI count range,0,PASS
+2007 NDMI mask matches count,0,PASS
+2007 BSI spectral range,0,PASS
+2007 BSI count range,0,PASS
+2007 BSI mask matches count,0,PASS
+2007 EVI spectral range,0,PASS
+2007 EVI count range,0,PASS
+2007 EVI mask matches count,0,PASS
+2007 common count range,0,PASS
+M01_Phase13_Spectral_Cube_2008_2011.tif grid,0,PASS
+M01_Phase13_Spectral_Cube_2008_2011.tif band count,0,PASS
+2008 NBR schema,0,PASS
+2008 NDVI schema,0,PASS
+2008 NDMI schema,0,PASS
+2008 BSI schema,0,PASS
+2008 EVI schema,0,PASS
+2008 NOBS_NBR schema,0,PASS
+2008 NOBS_NDVI schema,0,PASS
+2008 NOBS_NDMI schema,0,PASS
+2008 NOBS_BSI schema,0,PASS
+2008 NOBS_EVI schema,0,PASS
+2008 NOBS_COMMON schema,0,PASS
+2008 support consistent,0,PASS
+2008 Z00 pixel centers supported,0,PASS
+2008 NBR spectral range,0,PASS
+2008 NBR count range,0,PASS
+2008 NBR mask matches count,0,PASS
+2008 NDVI spectral range,0,PASS
+2008 NDVI count range,0,PASS
+2008 NDVI mask matches count,0,PASS
+2008 NDMI spectral range,0,PASS
+2008 NDMI count range,0,PASS
+2008 NDMI mask matches count,0,PASS
+2008 BSI spectral range,0,PASS
+2008 BSI count range,0,PASS
+2008 BSI mask matches count,0,PASS
+2008 EVI spectral range,0,PASS
+2008 EVI count range,0,PASS
+2008 EVI mask matches count,0,PASS
+2008 common count range,0,PASS
+2009 NBR schema,0,PASS
+2009 NDVI schema,0,PASS
+2009 NDMI schema,0,PASS
+2009 BSI schema,0,PASS
+2009 EVI schema,0,PASS
+2009 NOBS_NBR schema,0,PASS
+2009 NOBS_NDVI schema,0,PASS
+2009 NOBS_NDMI schema,0,PASS
+2009 NOBS_BSI schema,0,PASS
+2009 NOBS_EVI schema,0,PASS
+2009 NOBS_COMMON schema,0,PASS
+2009 support consistent,0,PASS
+2009 Z00 pixel centers supported,0,PASS
+2009 NBR spectral range,0,PASS
+2009 NBR count range,0,PASS
+2009 NBR mask matches count,0,PASS
+2009 NDVI spectral range,0,PASS
+2009 NDVI count range,0,PASS
+2009 NDVI mask matches count,0,PASS
+2009 NDMI spectral range,0,PASS
+2009 NDMI count range,0,PASS
+2009 NDMI mask matches count,0,PASS
+2009 BSI spectral range,0,PASS
+2009 BSI count range,0,PASS
+2009 BSI mask matches count,0,PASS
+2009 EVI spectral range,0,PASS
+2009 EVI count range,0,PASS
+2009 EVI mask matches count,0,PASS
+2009 common count range,0,PASS
+2010 NBR schema,0,PASS
+2010 NDVI schema,0,PASS
+2010 NDMI schema,0,PASS
+2010 BSI schema,0,PASS
+2010 EVI schema,0,PASS
+2010 NOBS_NBR schema,0,PASS
+2010 NOBS_NDVI schema,0,PASS
+2010 NOBS_NDMI schema,0,PASS
+2010 NOBS_BSI schema,0,PASS
+2010 NOBS_EVI schema,0,PASS
+2010 NOBS_COMMON schema,0,PASS
+2010 support consistent,0,PASS
+2010 Z00 pixel centers supported,0,PASS
+2010 NBR spectral range,0,PASS
+2010 NBR count range,0,PASS
+2010 NBR mask matches count,0,PASS
+2010 NDVI spectral range,0,PASS
+2010 NDVI count range,0,PASS
+2010 NDVI mask matches count,0,PASS
+2010 NDMI spectral range,0,PASS
+2010 NDMI count range,0,PASS
+2010 NDMI mask matches count,0,PASS
+2010 BSI spectral range,0,PASS
+2010 BSI count range,0,PASS
+2010 BSI mask matches count,0,PASS
+2010 EVI spectral range,0,PASS
+2010 EVI count range,0,PASS
+2010 EVI mask matches count,0,PASS
+2010 common count range,0,PASS
+2011 NBR schema,0,PASS
+2011 NDVI schema,0,PASS
+2011 NDMI schema,0,PASS
+2011 BSI schema,0,PASS
+2011 EVI schema,0,PASS
+2011 NOBS_NBR schema,0,PASS
+2011 NOBS_NDVI schema,0,PASS
+2011 NOBS_NDMI schema,0,PASS
+2011 NOBS_BSI schema,0,PASS
+2011 NOBS_EVI schema,0,PASS
+2011 NOBS_COMMON schema,0,PASS
+2011 support consistent,0,PASS
+2011 Z00 pixel centers supported,0,PASS
+2011 NBR spectral range,0,PASS
+2011 NBR count range,0,PASS
+2011 NBR mask matches count,0,PASS
+2011 NDVI spectral range,0,PASS
+2011 NDVI count range,0,PASS
+2011 NDVI mask matches count,0,PASS
+2011 NDMI spectral range,0,PASS
+2011 NDMI count range,0,PASS
+2011 NDMI mask matches count,0,PASS
+2011 BSI spectral range,0,PASS
+2011 BSI count range,0,PASS
+2011 BSI mask matches count,0,PASS
+2011 EVI spectral range,0,PASS
+2011 EVI count range,0,PASS
+2011 EVI mask matches count,0,PASS
+2011 common count range,0,PASS
+2011 pilot grid,0,PASS
+2011 pilot NBR exact,0,PASS
+2011 pilot NDVI exact,0,PASS
+2011 pilot NDMI exact,0,PASS
+2011 pilot BSI exact,0,PASS
+2011 pilot EVI exact,0,PASS
+2011 pilot NOBS_NBR exact,0,PASS
+2011 pilot NOBS_NDVI exact,0,PASS
+2011 pilot NOBS_NDMI exact,0,PASS
+2011 pilot NOBS_BSI exact,0,PASS
+2011 pilot NOBS_EVI exact,0,PASS
+2011 pilot NOBS_COMMON exact,0,PASS
+M01_Phase13_Spectral_Cube_2012_2015.tif grid,0,PASS
+M01_Phase13_Spectral_Cube_2012_2015.tif band count,0,PASS
+2012 NBR schema,0,PASS
+2012 NDVI schema,0,PASS
+2012 NDMI schema,0,PASS
+2012 BSI schema,0,PASS
+2012 EVI schema,0,PASS
+2012 NOBS_NBR schema,0,PASS
+2012 NOBS_NDVI schema,0,PASS
+2012 NOBS_NDMI schema,0,PASS
+2012 NOBS_BSI schema,0,PASS
+2012 NOBS_EVI schema,0,PASS
+2012 NOBS_COMMON schema,0,PASS
+2012 support consistent,0,PASS
+2012 Z00 pixel centers supported,0,PASS
+2012 NBR spectral range,0,PASS
+2012 NBR count range,0,PASS
+2012 NBR mask matches count,0,PASS
+2012 NDVI spectral range,0,PASS
+2012 NDVI count range,0,PASS
+2012 NDVI mask matches count,0,PASS
+2012 NDMI spectral range,0,PASS
+2012 NDMI count range,0,PASS
+2012 NDMI mask matches count,0,PASS
+2012 BSI spectral range,0,PASS
+2012 BSI count range,0,PASS
+2012 BSI mask matches count,0,PASS
+2012 EVI spectral range,0,PASS
+2012 EVI count range,0,PASS
+2012 EVI mask matches count,0,PASS
+2012 common count range,0,PASS
+2013 NBR schema,0,PASS
+2013 NDVI schema,0,PASS
+2013 NDMI schema,0,PASS
+2013 BSI schema,0,PASS
+2013 EVI schema,0,PASS
+2013 NOBS_NBR schema,0,PASS
+2013 NOBS_NDVI schema,0,PASS
+2013 NOBS_NDMI schema,0,PASS
+2013 NOBS_BSI schema,0,PASS
+2013 NOBS_EVI schema,0,PASS
+2013 NOBS_COMMON schema,0,PASS
+2013 support consistent,0,PASS
+2013 Z00 pixel centers supported,0,PASS
+2013 NBR spectral range,0,PASS
+2013 NBR count range,0,PASS
+2013 NBR mask matches count,0,PASS
+2013 NDVI spectral range,0,PASS
+2013 NDVI count range,0,PASS
+2013 NDVI mask matches count,0,PASS
+2013 NDMI spectral range,0,PASS
+2013 NDMI count range,0,PASS
+2013 NDMI mask matches count,0,PASS
+2013 BSI spectral range,0,PASS
+2013 BSI count range,0,PASS
+2013 BSI mask matches count,0,PASS
+2013 EVI spectral range,0,PASS
+2013 EVI count range,0,PASS
+2013 EVI mask matches count,0,PASS
+2013 common count range,0,PASS
+2013 pilot grid,0,PASS
+2013 pilot NBR exact,0,PASS
+2013 pilot NDVI exact,0,PASS
+2013 pilot NDMI exact,0,PASS
+2013 pilot BSI exact,0,PASS
+2013 pilot EVI exact,0,PASS
+2013 pilot NOBS_NBR exact,0,PASS
+2013 pilot NOBS_NDVI exact,0,PASS
+2013 pilot NOBS_NDMI exact,0,PASS
+2013 pilot NOBS_BSI exact,0,PASS
+2013 pilot NOBS_EVI exact,0,PASS
+2013 pilot NOBS_COMMON exact,0,PASS
+2014 NBR schema,0,PASS
+2014 NDVI schema,0,PASS
+2014 NDMI schema,0,PASS
+2014 BSI schema,0,PASS
+2014 EVI schema,0,PASS
+2014 NOBS_NBR schema,0,PASS
+2014 NOBS_NDVI schema,0,PASS
+2014 NOBS_NDMI schema,0,PASS
+2014 NOBS_BSI schema,0,PASS
+2014 NOBS_EVI schema,0,PASS
+2014 NOBS_COMMON schema,0,PASS
+2014 support consistent,0,PASS
+2014 Z00 pixel centers supported,0,PASS
+2014 NBR spectral range,0,PASS
+2014 NBR count range,0,PASS
+2014 NBR mask matches count,0,PASS
+2014 NDVI spectral range,0,PASS
+2014 NDVI count range,0,PASS
+2014 NDVI mask matches count,0,PASS
+2014 NDMI spectral range,0,PASS
+2014 NDMI count range,0,PASS
+2014 NDMI mask matches count,0,PASS
+2014 BSI spectral range,0,PASS
+2014 BSI count range,0,PASS
+2014 BSI mask matches count,0,PASS
+2014 EVI spectral range,0,PASS
+2014 EVI count range,0,PASS
+2014 EVI mask matches count,0,PASS
+2014 common count range,0,PASS
+2015 NBR schema,0,PASS
+2015 NDVI schema,0,PASS
+2015 NDMI schema,0,PASS
+2015 BSI schema,0,PASS
+2015 EVI schema,0,PASS
+2015 NOBS_NBR schema,0,PASS
+2015 NOBS_NDVI schema,0,PASS
+2015 NOBS_NDMI schema,0,PASS
+2015 NOBS_BSI schema,0,PASS
+2015 NOBS_EVI schema,0,PASS
+2015 NOBS_COMMON schema,0,PASS
+2015 support consistent,0,PASS
+2015 Z00 pixel centers supported,0,PASS
+2015 NBR spectral range,0,PASS
+2015 NBR count range,0,PASS
+2015 NBR mask matches count,0,PASS
+2015 NDVI spectral range,0,PASS
+2015 NDVI count range,0,PASS
+2015 NDVI mask matches count,0,PASS
+2015 NDMI spectral range,0,PASS
+2015 NDMI count range,0,PASS
+2015 NDMI mask matches count,0,PASS
+2015 BSI spectral range,0,PASS
+2015 BSI count range,0,PASS
+2015 BSI mask matches count,0,PASS
+2015 EVI spectral range,0,PASS
+2015 EVI count range,0,PASS
+2015 EVI mask matches count,0,PASS
+2015 common count range,0,PASS
+M01_Phase13_Spectral_Cube_2016_2019.tif grid,0,PASS
+M01_Phase13_Spectral_Cube_2016_2019.tif band count,0,PASS
+2016 NBR schema,0,PASS
+2016 NDVI schema,0,PASS
+2016 NDMI schema,0,PASS
+2016 BSI schema,0,PASS
+2016 EVI schema,0,PASS
+2016 NOBS_NBR schema,0,PASS
+2016 NOBS_NDVI schema,0,PASS
+2016 NOBS_NDMI schema,0,PASS
+2016 NOBS_BSI schema,0,PASS
+2016 NOBS_EVI schema,0,PASS
+2016 NOBS_COMMON schema,0,PASS
+2016 support consistent,0,PASS
+2016 Z00 pixel centers supported,0,PASS
+2016 NBR spectral range,0,PASS
+2016 NBR count range,0,PASS
+2016 NBR mask matches count,0,PASS
+2016 NDVI spectral range,0,PASS
+2016 NDVI count range,0,PASS
+2016 NDVI mask matches count,0,PASS
+2016 NDMI spectral range,0,PASS
+2016 NDMI count range,0,PASS
+2016 NDMI mask matches count,0,PASS
+2016 BSI spectral range,0,PASS
+2016 BSI count range,0,PASS
+2016 BSI mask matches count,0,PASS
+2016 EVI spectral range,0,PASS
+2016 EVI count range,0,PASS
+2016 EVI mask matches count,0,PASS
+2016 common count range,0,PASS
+2017 NBR schema,0,PASS
+2017 NDVI schema,0,PASS
+2017 NDMI schema,0,PASS
+2017 BSI schema,0,PASS
+2017 EVI schema,0,PASS
+2017 NOBS_NBR schema,0,PASS
+2017 NOBS_NDVI schema,0,PASS
+2017 NOBS_NDMI schema,0,PASS
+2017 NOBS_BSI schema,0,PASS
+2017 NOBS_EVI schema,0,PASS
+2017 NOBS_COMMON schema,0,PASS
+2017 support consistent,0,PASS
+2017 Z00 pixel centers supported,0,PASS
+2017 NBR spectral range,0,PASS
+2017 NBR count range,0,PASS
+2017 NBR mask matches count,0,PASS
+2017 NDVI spectral range,0,PASS
+2017 NDVI count range,0,PASS
+2017 NDVI mask matches count,0,PASS
+2017 NDMI spectral range,0,PASS
+2017 NDMI count range,0,PASS
+2017 NDMI mask matches count,0,PASS
+2017 BSI spectral range,0,PASS
+2017 BSI count range,0,PASS
+2017 BSI mask matches count,0,PASS
+2017 EVI spectral range,0,PASS
+2017 EVI count range,0,PASS
+2017 EVI mask matches count,0,PASS
+2017 common count range,0,PASS
+2018 NBR schema,0,PASS
+2018 NDVI schema,0,PASS
+2018 NDMI schema,0,PASS
+2018 BSI schema,0,PASS
+2018 EVI schema,0,PASS
+2018 NOBS_NBR schema,0,PASS
+2018 NOBS_NDVI schema,0,PASS
+2018 NOBS_NDMI schema,0,PASS
+2018 NOBS_BSI schema,0,PASS
+2018 NOBS_EVI schema,0,PASS
+2018 NOBS_COMMON schema,0,PASS
+2018 support consistent,0,PASS
+2018 Z00 pixel centers supported,0,PASS
+2018 NBR spectral range,0,PASS
+2018 NBR count range,0,PASS
+2018 NBR mask matches count,0,PASS
+2018 NDVI spectral range,0,PASS
+2018 NDVI count range,0,PASS
+2018 NDVI mask matches count,0,PASS
+2018 NDMI spectral range,0,PASS
+2018 NDMI count range,0,PASS
+2018 NDMI mask matches count,0,PASS
+2018 BSI spectral range,0,PASS
+2018 BSI count range,0,PASS
+2018 BSI mask matches count,0,PASS
+2018 EVI spectral range,0,PASS
+2018 EVI count range,0,PASS
+2018 EVI mask matches count,0,PASS
+2018 common count range,0,PASS
+2019 NBR schema,0,PASS
+2019 NDVI schema,0,PASS
+2019 NDMI schema,0,PASS
+2019 BSI schema,0,PASS
+2019 EVI schema,0,PASS
+2019 NOBS_NBR schema,0,PASS
+2019 NOBS_NDVI schema,0,PASS
+2019 NOBS_NDMI schema,0,PASS
+2019 NOBS_BSI schema,0,PASS
+2019 NOBS_EVI schema,0,PASS
+2019 NOBS_COMMON schema,0,PASS
+2019 support consistent,0,PASS
+2019 Z00 pixel centers supported,0,PASS
+2019 NBR spectral range,0,PASS
+2019 NBR count range,0,PASS
+2019 NBR mask matches count,0,PASS
+2019 NDVI spectral range,0,PASS
+2019 NDVI count range,0,PASS
+2019 NDVI mask matches count,0,PASS
+2019 NDMI spectral range,0,PASS
+2019 NDMI count range,0,PASS
+2019 NDMI mask matches count,0,PASS
+2019 BSI spectral range,0,PASS
+2019 BSI count range,0,PASS
+2019 BSI mask matches count,0,PASS
+2019 EVI spectral range,0,PASS
+2019 EVI count range,0,PASS
+2019 EVI mask matches count,0,PASS
+2019 common count range,0,PASS
+M01_Phase13_Spectral_Cube_2020_2023.tif grid,0,PASS
+M01_Phase13_Spectral_Cube_2020_2023.tif band count,0,PASS
+2020 NBR schema,0,PASS
+2020 NDVI schema,0,PASS
+2020 NDMI schema,0,PASS
+2020 BSI schema,0,PASS
+2020 EVI schema,0,PASS
+2020 NOBS_NBR schema,0,PASS
+2020 NOBS_NDVI schema,0,PASS
+2020 NOBS_NDMI schema,0,PASS
+2020 NOBS_BSI schema,0,PASS
+2020 NOBS_EVI schema,0,PASS
+2020 NOBS_COMMON schema,0,PASS
+2020 support consistent,0,PASS
+2020 Z00 pixel centers supported,0,PASS
+2020 NBR spectral range,0,PASS
+2020 NBR count range,0,PASS
+2020 NBR mask matches count,0,PASS
+2020 NDVI spectral range,0,PASS
+2020 NDVI count range,0,PASS
+2020 NDVI mask matches count,0,PASS
+2020 NDMI spectral range,0,PASS
+2020 NDMI count range,0,PASS
+2020 NDMI mask matches count,0,PASS
+2020 BSI spectral range,0,PASS
+2020 BSI count range,0,PASS
+2020 BSI mask matches count,0,PASS
+2020 EVI spectral range,0,PASS
+2020 EVI count range,0,PASS
+2020 EVI mask matches count,0,PASS
+2020 common count range,0,PASS
+2021 NBR schema,0,PASS
+2021 NDVI schema,0,PASS
+2021 NDMI schema,0,PASS
+2021 BSI schema,0,PASS
+2021 EVI schema,0,PASS
+2021 NOBS_NBR schema,0,PASS
+2021 NOBS_NDVI schema,0,PASS
+2021 NOBS_NDMI schema,0,PASS
+2021 NOBS_BSI schema,0,PASS
+2021 NOBS_EVI schema,0,PASS
+2021 NOBS_COMMON schema,0,PASS
+2021 support consistent,0,PASS
+2021 Z00 pixel centers supported,0,PASS
+2021 NBR spectral range,0,PASS
+2021 NBR count range,0,PASS
+2021 NBR mask matches count,0,PASS
+2021 NDVI spectral range,0,PASS
+2021 NDVI count range,0,PASS
+2021 NDVI mask matches count,0,PASS
+2021 NDMI spectral range,0,PASS
+2021 NDMI count range,0,PASS
+2021 NDMI mask matches count,0,PASS
+2021 BSI spectral range,0,PASS
+2021 BSI count range,0,PASS
+2021 BSI mask matches count,0,PASS
+2021 EVI spectral range,0,PASS
+2021 EVI count range,0,PASS
+2021 EVI mask matches count,0,PASS
+2021 common count range,0,PASS
+2022 NBR schema,0,PASS
+2022 NDVI schema,0,PASS
+2022 NDMI schema,0,PASS
+2022 BSI schema,0,PASS
+2022 EVI schema,0,PASS
+2022 NOBS_NBR schema,0,PASS
+2022 NOBS_NDVI schema,0,PASS
+2022 NOBS_NDMI schema,0,PASS
+2022 NOBS_BSI schema,0,PASS
+2022 NOBS_EVI schema,0,PASS
+2022 NOBS_COMMON schema,0,PASS
+2022 support consistent,0,PASS
+2022 Z00 pixel centers supported,0,PASS
+2022 NBR spectral range,0,PASS
+2022 NBR count range,0,PASS
+2022 NBR mask matches count,0,PASS
+2022 NDVI spectral range,0,PASS
+2022 NDVI count range,0,PASS
+2022 NDVI mask matches count,0,PASS
+2022 NDMI spectral range,0,PASS
+2022 NDMI count range,0,PASS
+2022 NDMI mask matches count,0,PASS
+2022 BSI spectral range,0,PASS
+2022 BSI count range,0,PASS
+2022 BSI mask matches count,0,PASS
+2022 EVI spectral range,0,PASS
+2022 EVI count range,0,PASS
+2022 EVI mask matches count,0,PASS
+2022 common count range,0,PASS
+2023 NBR schema,0,PASS
+2023 NDVI schema,0,PASS
+2023 NDMI schema,0,PASS
+2023 BSI schema,0,PASS
+2023 EVI schema,0,PASS
+2023 NOBS_NBR schema,0,PASS
+2023 NOBS_NDVI schema,0,PASS
+2023 NOBS_NDMI schema,0,PASS
+2023 NOBS_BSI schema,0,PASS
+2023 NOBS_EVI schema,0,PASS
+2023 NOBS_COMMON schema,0,PASS
+2023 support consistent,0,PASS
+2023 Z00 pixel centers supported,0,PASS
+2023 NBR spectral range,0,PASS
+2023 NBR count range,0,PASS
+2023 NBR mask matches count,0,PASS
+2023 NDVI spectral range,0,PASS
+2023 NDVI count range,0,PASS
+2023 NDVI mask matches count,0,PASS
+2023 NDMI spectral range,0,PASS
+2023 NDMI count range,0,PASS
+2023 NDMI mask matches count,0,PASS
+2023 BSI spectral range,0,PASS
+2023 BSI count range,0,PASS
+2023 BSI mask matches count,0,PASS
+2023 EVI spectral range,0,PASS
+2023 EVI count range,0,PASS
+2023 EVI mask matches count,0,PASS
+2023 common count range,0,PASS
+M01_Phase13_Spectral_Cube_2024_2025.tif grid,0,PASS
+M01_Phase13_Spectral_Cube_2024_2025.tif band count,0,PASS
+2024 NBR schema,0,PASS
+2024 NDVI schema,0,PASS
+2024 NDMI schema,0,PASS
+2024 BSI schema,0,PASS
+2024 EVI schema,0,PASS
+2024 NOBS_NBR schema,0,PASS
+2024 NOBS_NDVI schema,0,PASS
+2024 NOBS_NDMI schema,0,PASS
+2024 NOBS_BSI schema,0,PASS
+2024 NOBS_EVI schema,0,PASS
+2024 NOBS_COMMON schema,0,PASS
+2024 support consistent,0,PASS
+2024 Z00 pixel centers supported,0,PASS
+2024 NBR spectral range,0,PASS
+2024 NBR count range,0,PASS
+2024 NBR mask matches count,0,PASS
+2024 NDVI spectral range,0,PASS
+2024 NDVI count range,0,PASS
+2024 NDVI mask matches count,0,PASS
+2024 NDMI spectral range,0,PASS
+2024 NDMI count range,0,PASS
+2024 NDMI mask matches count,0,PASS
+2024 BSI spectral range,0,PASS
+2024 BSI count range,0,PASS
+2024 BSI mask matches count,0,PASS
+2024 EVI spectral range,0,PASS
+2024 EVI count range,0,PASS
+2024 EVI mask matches count,0,PASS
+2024 common count range,0,PASS
+2025 NBR schema,0,PASS
+2025 NDVI schema,0,PASS
+2025 NDMI schema,0,PASS
+2025 BSI schema,0,PASS
+2025 EVI schema,0,PASS
+2025 NOBS_NBR schema,0,PASS
+2025 NOBS_NDVI schema,0,PASS
+2025 NOBS_NDMI schema,0,PASS
+2025 NOBS_BSI schema,0,PASS
+2025 NOBS_EVI schema,0,PASS
+2025 NOBS_COMMON schema,0,PASS
+2025 support consistent,0,PASS
+2025 Z00 pixel centers supported,0,PASS
+2025 NBR spectral range,0,PASS
+2025 NBR count range,0,PASS
+2025 NBR mask matches count,0,PASS
+2025 NDVI spectral range,0,PASS
+2025 NDVI count range,0,PASS
+2025 NDVI mask matches count,0,PASS
+2025 NDMI spectral range,0,PASS
+2025 NDMI count range,0,PASS
+2025 NDMI mask matches count,0,PASS
+2025 BSI spectral range,0,PASS
+2025 BSI count range,0,PASS
+2025 BSI mask matches count,0,PASS
+2025 EVI spectral range,0,PASS
+2025 EVI count range,0,PASS
+2025 EVI mask matches count,0,PASS
+2025 common count range,0,PASS
+2025 pilot grid,0,PASS
+2025 pilot NBR exact,0,PASS
+2025 pilot NDVI exact,0,PASS
+2025 pilot NDMI exact,0,PASS
+2025 pilot BSI exact,0,PASS
+2025 pilot EVI exact,0,PASS
+2025 pilot NOBS_NBR exact,0,PASS
+2025 pilot NOBS_NDVI exact,0,PASS
+2025 pilot NOBS_NDMI exact,0,PASS
+2025 pilot NOBS_BSI exact,0,PASS
+2025 pilot NOBS_EVI exact,0,PASS
+2025 pilot NOBS_COMMON exact,0,PASS

@@ -1,0 +1,19 @@
+field,bit,meaning
+p22 QA_FLAGS / p23 PHASE22_QA_FLAGS,1,fitted NBR outside physical range
+p22 QA_FLAGS / p23 PHASE22_QA_FLAGS,2,reconstructed RMSE >0.15
+p22 QA_FLAGS / p23 PHASE22_QA_FLAGS,4,fewer than 20 Q3 years
+p22 QA_FLAGS / p23 PHASE22_QA_FLAGS,8,GEE RMSE zero
+p22 QA_FLAGS / p23 PHASE22_QA_FLAGS,16,primary interval intersects 2013
+p22 QA_FLAGS / p23 PHASE22_QA_FLAGS,32,primary loss begins at first vertex
+p22 QA_FLAGS / p23 PHASE22_QA_FLAGS,64,trough final vertex
+p22 QA_FLAGS / p23 PHASE22_QA_FLAGS,128,last fitted year before 2025
+p22 QA_FLAGS / p23 PHASE22_QA_FLAGS,256,primary interval intersects 2003 or 2011
+p4 REASON_FLAGS,1,recent dual decline
+p4 REASON_FLAGS,2,historical corroborated no-rebound criterion
+p4 REASON_FLAGS,4,insufficient recent data
+p4 REASON_FLAGS,8,direction disagreement
+p4 REASON_FLAGS,16,model count !=3
+p4 REASON_FLAGS,32,MMU class not unanimous
+p4 REASON_FLAGS,64,Q3 class 8/9
+p4 REASON_FLAGS,128,unanimous persistent
+p4 REASON_FLAGS,256,unanimous rebound

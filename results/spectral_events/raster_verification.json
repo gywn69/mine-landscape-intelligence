@@ -1,0 +1,10 @@
+{
+  "bands": 32,
+  "width": 995,
+  "height": 996,
+  "EPSG": 32650,
+  "valid_pixels": 773806,
+  "loss_pixels": 472406,
+  "paired_pixels": 318525,
+  "status": "PASS"
+}

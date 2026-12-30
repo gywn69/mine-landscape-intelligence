@@ -1,0 +1,7 @@
+capacity,strategy,selected_cells,decline_ha,decline_pct_of_aoi_signal,hotspots_represented,hotspots_represented_pct,historical_loss_ha,evidence_gap_ha,detail,area_retained_pct
+25,area_only,25,900.0,10.7127,2,1.1173,0.0,0.0,Equal cell effort; not a routing model,100.0
+25,diversified,25,817.38,9.7293,16,8.9385,15.48,55.62,Equal cell effort; not a routing model,90.82
+50,area_only,50,1796.94,21.389,3,1.676,0.45,2.61,Equal cell effort; not a routing model,100.0
+50,diversified,50,1628.37,19.3825,25,13.9665,32.4,107.1,Equal cell effort; not a routing model,90.6191
+100,area_only,100,3436.92,40.9097,6,3.352,34.02,88.38,Equal cell effort; not a routing model,100.0
+100,diversified,100,3098.97,36.8871,46,25.6983,65.88,291.96,Equal cell effort; not a routing model,90.1671

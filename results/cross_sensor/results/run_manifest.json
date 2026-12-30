@@ -1,0 +1,19 @@
+{
+  "scope": "2019\u20132025 cross-sensor agreement; not ground-truth accuracy",
+  "input_sha256": {
+    "drive-download-20261229T162830Z-1-001.zip": "6b80dcd1d853ae092f95e3f41e413b840f3d4f693f945159915bf2f914931fb8",
+    "landsat_annual_2019_2025.csv": "af53169d29b1a56f261fa43673b2d38820cb616886548a61e0f2e926a35e511c",
+    "locked_samples.csv": "d71442bd8d176da852cfce6abe5786f4aa773976ff524758f863019d93d5f89e",
+    "design_weights.csv": "755771a2993c8e4e2c4550a0ba128956f75c42235a144d2e7f4d2fe9b4e2b6cc"
+  },
+  "qa": "480 IDs, 3360 sample-years, 30240 grid records, no duplicates",
+  "minimum_valid_scenes": 3,
+  "minimum_qualified_core_samples": 7,
+  "minimum_paired_years_each_window": 2,
+  "thresholds": [
+    0.05,
+    0.1,
+    0.15
+  ],
+  "weights": "conditional descriptive estimates; unresolved coverage separately reported"
+}

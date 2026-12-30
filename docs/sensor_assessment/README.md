@@ -1,0 +1,11 @@
+# Cross-sensor matched-pair assessment
+## Reproduction
+Put the six original M01_Harmonization_*.csv files in an input folder. Python dependencies: NumPy, pandas, scikit-learn, Matplotlib.
+```bash
+python evaluate.py /path/to/inputs /path/to/evidence
+python plot_evidence.py /path/to/evidence
+```
+## Audit
+6 CSVs, 560 matched scene pairs, 305 with valid samples, 63,265 sampled pixels. No duplicate sample keys or pair IDs; relevant sample attributes are complete; reflectance limits, time/overlap conditions, WRS fallback, per-zone quota and blocks audited. All paired acquisitions are approximately 8 days apart; no near-coincident pairs. Therefore pair residuals conflate sensor response and temporal/atmospheric variability. 255 pairs have zero jointly valid samples; this may imply observation-selection bias. Nonwater modeling domain: 62,744 samples. Simultaneous out-of-fold evaluation uses 5 connected acquisition-date component folds and 5 spatial-block folds; each test combination excludes both corresponding groups from training. The connected date graph prevents sharing acquisition dates (and thus scene IDs) across train/test; spatial blocks are not buffer-separated. Weighting gives equal total weight per scene pair in each fit and evaluation subset. Index comparisons use common finite samples across all four models, so same rows are compared (62,442 for the three indices).
+## Models and decision
+M0 identity; M1 weighted mean-offset; M2 weighted bandwise affine OLS; M3 weighted robust Huber-like IRLS. Final candidate coefficients are fit on all nonwater observations but ARE NOT ACCEPTED production corrections. Validation NBR RMSE (M0/M1/M2/M3): L5→L7 0.10459/0.10830/0.10884/0.11146; L7→L8 0.10184/0.10110/0.12470/0.12495; L9→L8 0.11007/0.10967/0.13496/0.13080. Linear correction improves reflectance RMSE but substantially worsens NBR, particularly Z01. Use M0 as primary spectral time-series baseline; do not chain or apply learned coefficients. M1 remains sensitivity candidate, with no material NBR improvement. No independent external stability check or near-coincident calibration; this is a matched-pair empirical evaluation, not a pure sensor calibration. A sensitivity model with an independently validated published transform can be considered separately. No claim of absolute spectral equivalence or field-verified reclamation success.

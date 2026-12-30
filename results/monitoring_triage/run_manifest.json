@@ -1,0 +1,14 @@
+{
+  "aoi_supported_pixels": 771985,
+  "support_outside_exact_aoi_excluded": 1821,
+  "zone_partition_ok": true,
+  "action_closure_ok": true,
+  "grid_closure_ok": true,
+  "recent_eligible_pixels": 766874,
+  "sample_count": 480,
+  "samples_outside_aoi": 0,
+  "planning_cells": 2017,
+  "decline_cells": 1149,
+  "threshold": 0.1,
+  "raster_roundtrip_nodata_all_bands_ok": true
+}

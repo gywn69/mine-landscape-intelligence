@@ -1,0 +1,136 @@
+zone,scenario,code,class_name,pixels,area_ha
+Z00,permissive,0,No qualifying NBR loss; variable or unresolved,155147,13963.23
+Z00,permissive,1,Low observed variability; no qualifying NBR loss,142302,12807.18
+Z00,permissive,2,Loss not corroborated by supporting indices,23819,2143.71
+Z00,permissive,3,Corroborated loss; no qualifying NBR rebound,135352,12181.68
+Z00,permissive,4,Corroborated loss; rebound not corroborated,40816,3673.44
+Z00,permissive,5,Corroborated rebound candidate,74688,6721.92
+Z00,permissive,6,Persistent rebound candidate,144627,13016.43
+Z00,permissive,7,Later qualifying NBR loss after corroborated primary,34180,3076.2
+Z00,permissive,8,Insufficient evidence / technical review,21054,1894.86
+Z00,baseline,0,No qualifying NBR loss; variable or unresolved,155147,13963.23
+Z00,baseline,1,Low observed variability; no qualifying NBR loss,142302,12807.18
+Z00,baseline,2,Loss not corroborated by supporting indices,37286,3355.74
+Z00,baseline,3,Corroborated loss; no qualifying NBR rebound,131188,11806.92
+Z00,baseline,4,Corroborated loss; rebound not corroborated,54196,4877.639999999999
+Z00,baseline,5,Corroborated rebound candidate,64789,5831.01
+Z00,baseline,6,Persistent rebound candidate,132259,11903.31
+Z00,baseline,7,Later qualifying NBR loss after corroborated primary,33764,3038.7599999999998
+Z00,baseline,8,Insufficient evidence / technical review,21054,1894.86
+Z00,conservative,0,No qualifying NBR loss; variable or unresolved,155147,13963.23
+Z00,conservative,1,Low observed variability; no qualifying NBR loss,142302,12807.18
+Z00,conservative,2,Loss not corroborated by supporting indices,86859,7817.3099999999995
+Z00,conservative,3,Corroborated loss; no qualifying NBR rebound,117069,10536.21
+Z00,conservative,4,Corroborated loss; rebound not corroborated,67798,6101.82
+Z00,conservative,5,Corroborated rebound candidate,45875,4128.75
+Z00,conservative,6,Persistent rebound candidate,103830,9344.699999999999
+Z00,conservative,7,Later qualifying NBR loss after corroborated primary,31590,2843.1
+Z00,conservative,8,Insufficient evidence / technical review,21515,1936.35
+Z01,permissive,0,No qualifying NBR loss; variable or unresolved,13744,1236.96
+Z01,permissive,1,Low observed variability; no qualifying NBR loss,6203,558.27
+Z01,permissive,2,Loss not corroborated by supporting indices,5858,527.22
+Z01,permissive,3,Corroborated loss; no qualifying NBR rebound,33307,2997.63
+Z01,permissive,4,Corroborated loss; rebound not corroborated,15409,1386.81
+Z01,permissive,5,Corroborated rebound candidate,45103,4059.27
+Z01,permissive,6,Persistent rebound candidate,74338,6690.42
+Z01,permissive,7,Later qualifying NBR loss after corroborated primary,21259,1913.31
+Z01,permissive,8,Insufficient evidence / technical review,19284,1735.56
+Z01,baseline,0,No qualifying NBR loss; variable or unresolved,13744,1236.96
+Z01,baseline,1,Low observed variability; no qualifying NBR loss,6203,558.27
+Z01,baseline,2,Loss not corroborated by supporting indices,7410,666.9
+Z01,baseline,3,Corroborated loss; no qualifying NBR rebound,32675,2940.75
+Z01,baseline,4,Corroborated loss; rebound not corroborated,19885,1789.6499999999999
+Z01,baseline,5,Corroborated rebound candidate,40752,3667.68
+Z01,baseline,6,Persistent rebound candidate,73354,6601.86
+Z01,baseline,7,Later qualifying NBR loss after corroborated primary,21198,1907.82
+Z01,baseline,8,Insufficient evidence / technical review,19284,1735.56
+Z01,conservative,0,No qualifying NBR loss; variable or unresolved,13744,1236.96
+Z01,conservative,1,Low observed variability; no qualifying NBR loss,6203,558.27
+Z01,conservative,2,Loss not corroborated by supporting indices,12637,1137.33
+Z01,conservative,3,Corroborated loss; no qualifying NBR rebound,30804,2772.3599999999997
+Z01,conservative,4,Corroborated loss; rebound not corroborated,28503,2565.27
+Z01,conservative,5,Corroborated rebound candidate,31617,2845.5299999999997
+Z01,conservative,6,Persistent rebound candidate,70337,6330.33
+Z01,conservative,7,Later qualifying NBR loss after corroborated primary,20920,1882.8
+Z01,conservative,8,Insufficient evidence / technical review,19740,1776.6
+Z02,permissive,0,No qualifying NBR loss; variable or unresolved,76516,6886.44
+Z02,permissive,1,Low observed variability; no qualifying NBR loss,88506,7965.54
+Z02,permissive,2,Loss not corroborated by supporting indices,9387,844.8299999999999
+Z02,permissive,3,Corroborated loss; no qualifying NBR rebound,87919,7912.71
+Z02,permissive,4,Corroborated loss; rebound not corroborated,16481,1483.29
+Z02,permissive,5,Corroborated rebound candidate,22189,1997.01
+Z02,permissive,6,Persistent rebound candidate,42291,3806.19
+Z02,permissive,7,Later qualifying NBR loss after corroborated primary,10231,920.79
+Z02,permissive,8,Insufficient evidence / technical review,1661,149.48999999999998
+Z02,baseline,0,No qualifying NBR loss; variable or unresolved,76516,6886.44
+Z02,baseline,1,Low observed variability; no qualifying NBR loss,88506,7965.54
+Z02,baseline,2,Loss not corroborated by supporting indices,15263,1373.6699999999998
+Z02,baseline,3,Corroborated loss; no qualifying NBR rebound,85714,7714.259999999999
+Z02,baseline,4,Corroborated loss; rebound not corroborated,21565,1940.85
+Z02,baseline,5,Corroborated rebound candidate,18523,1667.07
+Z02,baseline,6,Persistent rebound candidate,37398,3365.8199999999997
+Z02,baseline,7,Later qualifying NBR loss after corroborated primary,10035,903.15
+Z02,baseline,8,Insufficient evidence / technical review,1661,149.48999999999998
+Z02,conservative,0,No qualifying NBR loss; variable or unresolved,76516,6886.44
+Z02,conservative,1,Low observed variability; no qualifying NBR loss,88506,7965.54
+Z02,conservative,2,Loss not corroborated by supporting indices,39064,3515.7599999999998
+Z02,conservative,3,Corroborated loss; no qualifying NBR rebound,77450,6970.5
+Z02,conservative,4,Corroborated loss; rebound not corroborated,25953,2335.77
+Z02,conservative,5,Corroborated rebound candidate,11972,1077.48
+Z02,conservative,6,Persistent rebound candidate,25142,2262.7799999999997
+Z02,conservative,7,Later qualifying NBR loss after corroborated primary,8912,802.0799999999999
+Z02,conservative,8,Insufficient evidence / technical review,1666,149.94
+Z03,permissive,0,No qualifying NBR loss; variable or unresolved,64887,5839.83
+Z03,permissive,1,Low observed variability; no qualifying NBR loss,47593,4283.37
+Z03,permissive,2,Loss not corroborated by supporting indices,8574,771.66
+Z03,permissive,3,Corroborated loss; no qualifying NBR rebound,14126,1271.34
+Z03,permissive,4,Corroborated loss; rebound not corroborated,8926,803.3399999999999
+Z03,permissive,5,Corroborated rebound candidate,7396,665.64
+Z03,permissive,6,Persistent rebound candidate,27998,2519.8199999999997
+Z03,permissive,7,Later qualifying NBR loss after corroborated primary,2690,242.1
+Z03,permissive,8,Insufficient evidence / technical review,109,9.81
+Z03,baseline,0,No qualifying NBR loss; variable or unresolved,64887,5839.83
+Z03,baseline,1,Low observed variability; no qualifying NBR loss,47593,4283.37
+Z03,baseline,2,Loss not corroborated by supporting indices,14613,1315.1699999999998
+Z03,baseline,3,Corroborated loss; no qualifying NBR rebound,12799,1151.9099999999999
+Z03,baseline,4,Corroborated loss; rebound not corroborated,12746,1147.1399999999999
+Z03,baseline,5,Corroborated rebound candidate,5514,496.26
+Z03,baseline,6,Persistent rebound candidate,21507,1935.6299999999999
+Z03,baseline,7,Later qualifying NBR loss after corroborated primary,2531,227.79
+Z03,baseline,8,Insufficient evidence / technical review,109,9.81
+Z03,conservative,0,No qualifying NBR loss; variable or unresolved,64887,5839.83
+Z03,conservative,1,Low observed variability; no qualifying NBR loss,47593,4283.37
+Z03,conservative,2,Loss not corroborated by supporting indices,35158,3164.22
+Z03,conservative,3,Corroborated loss; no qualifying NBR rebound,8815,793.35
+Z03,conservative,4,Corroborated loss; rebound not corroborated,13342,1200.78
+Z03,conservative,5,Corroborated rebound candidate,2286,205.73999999999998
+Z03,conservative,6,Persistent rebound candidate,8351,751.5899999999999
+Z03,conservative,7,Later qualifying NBR loss after corroborated primary,1758,158.22
+Z03,conservative,8,Insufficient evidence / technical review,109,9.81
+SUPPORT,permissive,0,No qualifying NBR loss; variable or unresolved,155718,14014.619999999999
+SUPPORT,permissive,1,Low observed variability; no qualifying NBR loss,142725,12845.25
+SUPPORT,permissive,2,Loss not corroborated by supporting indices,23887,2149.83
+SUPPORT,permissive,3,Corroborated loss; no qualifying NBR rebound,135505,12195.449999999999
+SUPPORT,permissive,4,Corroborated loss; rebound not corroborated,40916,3682.44
+SUPPORT,permissive,5,Corroborated rebound candidate,74819,6733.71
+SUPPORT,permissive,6,Persistent rebound candidate,144959,13046.31
+SUPPORT,permissive,7,Later qualifying NBR loss after corroborated primary,34215,3079.35
+SUPPORT,permissive,8,Insufficient evidence / technical review,21062,1895.58
+SUPPORT,baseline,0,No qualifying NBR loss; variable or unresolved,155718,14014.619999999999
+SUPPORT,baseline,1,Low observed variability; no qualifying NBR loss,142725,12845.25
+SUPPORT,baseline,2,Loss not corroborated by supporting indices,37418,3367.62
+SUPPORT,baseline,3,Corroborated loss; no qualifying NBR rebound,131325,11819.25
+SUPPORT,baseline,4,Corroborated loss; rebound not corroborated,54322,4888.98
+SUPPORT,baseline,5,Corroborated rebound candidate,64892,5840.28
+SUPPORT,baseline,6,Persistent rebound candidate,132545,11929.05
+SUPPORT,baseline,7,Later qualifying NBR loss after corroborated primary,33799,3041.91
+SUPPORT,baseline,8,Insufficient evidence / technical review,21062,1895.58
+SUPPORT,conservative,0,No qualifying NBR loss; variable or unresolved,155718,14014.619999999999
+SUPPORT,conservative,1,Low observed variability; no qualifying NBR loss,142725,12845.25
+SUPPORT,conservative,2,Loss not corroborated by supporting indices,87170,7845.299999999999
+SUPPORT,conservative,3,Corroborated loss; no qualifying NBR rebound,117167,10545.029999999999
+SUPPORT,conservative,4,Corroborated loss; rebound not corroborated,67951,6115.59
+SUPPORT,conservative,5,Corroborated rebound candidate,45940,4134.599999999999
+SUPPORT,conservative,6,Persistent rebound candidate,103995,9359.55
+SUPPORT,conservative,7,Later qualifying NBR loss after corroborated primary,31617,2845.5299999999997
+SUPPORT,conservative,8,Insufficient evidence / technical review,21523,1937.07

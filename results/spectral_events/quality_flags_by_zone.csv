@@ -1,0 +1,6 @@
+zone,physical_range_pixels,rmse_gt015_pixels,short_record_pixels,ee_rmse_zero_pixels,loss_crosses_2013_pixels,loss_crosses_weak_year_pixels,loss_at_first_vertex_pixels,loss_trough_at_last_vertex_pixels,loss_last_year_lt2025_pixels
+Z00,81,19783,84,17719,224567,280509,222492,113563,2842
+Z01,80,18068,47,771,107695,147243,120247,26365,2354
+Z02,1,1608,37,9806,91538,97530,78190,73852,392
+Z03,0,107,0,7142,25334,35736,24055,13346,96
+SUPPORT,81,19791,84,17772,224938,280982,222823,113715,2842

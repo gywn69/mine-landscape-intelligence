@@ -1,0 +1,9 @@
+{
+  "relative_links_verified": 42,
+  "archived_nonfigure_files_byte_identical": 112,
+  "public_filename_check": "PASS",
+  "archived_metric_tests": "23/23 passed",
+  "python_compile": "PASS",
+  "full_fixed_input_replay_this_revision": "not rerun",
+  "source_archive_identifiers": "retained for compatibility"
+}

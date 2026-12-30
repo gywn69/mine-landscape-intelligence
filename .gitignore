@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+outputs/
+raw/
+staging/
+*.zip
+*.tif
+*.tiff
+*.gpkg
+!data/annual_cube/pilot_support.tif

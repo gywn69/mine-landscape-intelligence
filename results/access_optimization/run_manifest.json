@@ -1,0 +1,25 @@
+{
+  "alignment_exact": true,
+  "input_width": 1395,
+  "input_height": 1396,
+  "input_road_pixels": 23955,
+  "aoi_pixels": 771985,
+  "aoi_road_pixels": 13064,
+  "decline_pixels": 93347,
+  "valid_terrain_proxy_pixels": 771985,
+  "decline_historical_water_pixels": 442,
+  "decline_missing_height_error_pixels": 859,
+  "decline_edited_pixels": 859,
+  "grid_count": 2017,
+  "hotspot_count": 179,
+  "slope_min_max_deg": [
+    0.0,
+    47.418819427490234
+  ],
+  "road_dist_capped_pct": 0.0,
+  "scenario_nested": true,
+  "raster_nodata_roundtrip": true,
+  "all_stage1_optimal": true,
+  "all_stage2_optimal": true,
+  "all_retention_constraints": true
+}

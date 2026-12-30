@@ -1,0 +1,172 @@
+check,error_count,status
+NW dimensions,0,PASS
+NW projection/grid,0,PASS
+NW band 1 AOI_SUPPORT schema,0,PASS
+NW band 2 VALID_YEARS_GE1 schema,0,PASS
+NW band 3 VALID_YEARS_GE3 schema,0,PASS
+NW band 4 VALID_YEARS_GE5 schema,0,PASS
+NW band 5 FIT_OK schema,0,PASS
+NW band 6 N_VERT schema,0,PASS
+NW band 7 RMSE_X10000 schema,0,PASS
+NW band 8 VYEAR_1 schema,0,PASS
+NW band 9 VYEAR_2 schema,0,PASS
+NW band 10 VYEAR_3 schema,0,PASS
+NW band 11 VYEAR_4 schema,0,PASS
+NW band 12 VYEAR_5 schema,0,PASS
+NW band 13 VYEAR_6 schema,0,PASS
+NW band 14 VYEAR_7 schema,0,PASS
+NW band 15 VNBR_1 schema,0,PASS
+NW band 16 VNBR_2 schema,0,PASS
+NW band 17 VNBR_3 schema,0,PASS
+NW band 18 VNBR_4 schema,0,PASS
+NW band 19 VNBR_5 schema,0,PASS
+NW band 20 VNBR_6 schema,0,PASS
+NW band 21 VNBR_7 schema,0,PASS
+NE dimensions,0,PASS
+NE projection/grid,0,PASS
+NE band 1 AOI_SUPPORT schema,0,PASS
+NE band 2 VALID_YEARS_GE1 schema,0,PASS
+NE band 3 VALID_YEARS_GE3 schema,0,PASS
+NE band 4 VALID_YEARS_GE5 schema,0,PASS
+NE band 5 FIT_OK schema,0,PASS
+NE band 6 N_VERT schema,0,PASS
+NE band 7 RMSE_X10000 schema,0,PASS
+NE band 8 VYEAR_1 schema,0,PASS
+NE band 9 VYEAR_2 schema,0,PASS
+NE band 10 VYEAR_3 schema,0,PASS
+NE band 11 VYEAR_4 schema,0,PASS
+NE band 12 VYEAR_5 schema,0,PASS
+NE band 13 VYEAR_6 schema,0,PASS
+NE band 14 VYEAR_7 schema,0,PASS
+NE band 15 VNBR_1 schema,0,PASS
+NE band 16 VNBR_2 schema,0,PASS
+NE band 17 VNBR_3 schema,0,PASS
+NE band 18 VNBR_4 schema,0,PASS
+NE band 19 VNBR_5 schema,0,PASS
+NE band 20 VNBR_6 schema,0,PASS
+NE band 21 VNBR_7 schema,0,PASS
+SW dimensions,0,PASS
+SW projection/grid,0,PASS
+SW band 1 AOI_SUPPORT schema,0,PASS
+SW band 2 VALID_YEARS_GE1 schema,0,PASS
+SW band 3 VALID_YEARS_GE3 schema,0,PASS
+SW band 4 VALID_YEARS_GE5 schema,0,PASS
+SW band 5 FIT_OK schema,0,PASS
+SW band 6 N_VERT schema,0,PASS
+SW band 7 RMSE_X10000 schema,0,PASS
+SW band 8 VYEAR_1 schema,0,PASS
+SW band 9 VYEAR_2 schema,0,PASS
+SW band 10 VYEAR_3 schema,0,PASS
+SW band 11 VYEAR_4 schema,0,PASS
+SW band 12 VYEAR_5 schema,0,PASS
+SW band 13 VYEAR_6 schema,0,PASS
+SW band 14 VYEAR_7 schema,0,PASS
+SW band 15 VNBR_1 schema,0,PASS
+SW band 16 VNBR_2 schema,0,PASS
+SW band 17 VNBR_3 schema,0,PASS
+SW band 18 VNBR_4 schema,0,PASS
+SW band 19 VNBR_5 schema,0,PASS
+SW band 20 VNBR_6 schema,0,PASS
+SW band 21 VNBR_7 schema,0,PASS
+SE dimensions,0,PASS
+SE projection/grid,0,PASS
+SE band 1 AOI_SUPPORT schema,0,PASS
+SE band 2 VALID_YEARS_GE1 schema,0,PASS
+SE band 3 VALID_YEARS_GE3 schema,0,PASS
+SE band 4 VALID_YEARS_GE5 schema,0,PASS
+SE band 5 FIT_OK schema,0,PASS
+SE band 6 N_VERT schema,0,PASS
+SE band 7 RMSE_X10000 schema,0,PASS
+SE band 8 VYEAR_1 schema,0,PASS
+SE band 9 VYEAR_2 schema,0,PASS
+SE band 10 VYEAR_3 schema,0,PASS
+SE band 11 VYEAR_4 schema,0,PASS
+SE band 12 VYEAR_5 schema,0,PASS
+SE band 13 VYEAR_6 schema,0,PASS
+SE band 14 VYEAR_7 schema,0,PASS
+SE band 15 VNBR_1 schema,0,PASS
+SE band 16 VNBR_2 schema,0,PASS
+SE band 17 VNBR_3 schema,0,PASS
+SE band 18 VNBR_4 schema,0,PASS
+SE band 19 VNBR_5 schema,0,PASS
+SE band 20 VNBR_6 schema,0,PASS
+SE band 21 VNBR_7 schema,0,PASS
+tile occupancy exactly once,0,PASS
+pilot reference grid,0,PASS
+support equals pilot,0,PASS
+AOI support domain,0,PASS
+AOI_SUPPORT exterior ND,0,PASS
+VALID_YEARS_GE1 exterior ND,0,PASS
+VALID_YEARS_GE3 exterior ND,0,PASS
+VALID_YEARS_GE5 exterior ND,0,PASS
+FIT_OK exterior ND,0,PASS
+N_VERT exterior ND,0,PASS
+RMSE_X10000 exterior ND,0,PASS
+VYEAR_1 exterior ND,0,PASS
+VYEAR_2 exterior ND,0,PASS
+VYEAR_3 exterior ND,0,PASS
+VYEAR_4 exterior ND,0,PASS
+VYEAR_5 exterior ND,0,PASS
+VYEAR_6 exterior ND,0,PASS
+VYEAR_7 exterior ND,0,PASS
+VNBR_1 exterior ND,0,PASS
+VNBR_2 exterior ND,0,PASS
+VNBR_3 exterior ND,0,PASS
+VNBR_4 exterior ND,0,PASS
+VNBR_5 exterior ND,0,PASS
+VNBR_6 exterior ND,0,PASS
+VNBR_7 exterior ND,0,PASS
+M01_Phase13_Spectral_Cube_2000_2003.tif reference grid,0,PASS
+M01_Phase13_Spectral_Cube_2004_2007.tif reference grid,0,PASS
+M01_Phase13_Spectral_Cube_2008_2011.tif reference grid,0,PASS
+M01_Phase13_Spectral_Cube_2012_2015.tif reference grid,0,PASS
+M01_Phase13_Spectral_Cube_2016_2019.tif reference grid,0,PASS
+M01_Phase13_Spectral_Cube_2020_2023.tif reference grid,0,PASS
+M01_Phase13_Spectral_Cube_2024_2025.tif reference grid,0,PASS
+reference years complete and unique,0,PASS
+Q1 annual support exact,0,PASS
+Q3 annual support exact,0,PASS
+Q5 annual support exact,0,PASS
+FIT_OK domain,0,PASS
+fit implies sufficient years,0,PASS
+missing model count zero,0,PASS
+RMSE valid where fit,0,PASS
+RMSE ND where no fit,0,PASS
+vertex counts 2–7 where fit,0,PASS
+first vertex equals first Q3 valid year,0,PASS
+last vertex equals last Q3 valid year,0,PASS
+vertex 1 year valid range,0,PASS
+vertex 1 corresponds to valid observation,0,PASS
+vertex 1 fitted value present,0,PASS
+vertex 1 inactive slots nodata,0,PASS
+vertex 2 year valid range,0,PASS
+vertex 2 corresponds to valid observation,0,PASS
+vertex 2 fitted value present,0,PASS
+vertex 2 inactive slots nodata,0,PASS
+vertex 2 strictly increasing,0,PASS
+vertex 3 year valid range,0,PASS
+vertex 3 corresponds to valid observation,0,PASS
+vertex 3 fitted value present,0,PASS
+vertex 3 inactive slots nodata,0,PASS
+vertex 3 strictly increasing,0,PASS
+vertex 4 year valid range,0,PASS
+vertex 4 corresponds to valid observation,0,PASS
+vertex 4 fitted value present,0,PASS
+vertex 4 inactive slots nodata,0,PASS
+vertex 4 strictly increasing,0,PASS
+vertex 5 year valid range,0,PASS
+vertex 5 corresponds to valid observation,0,PASS
+vertex 5 fitted value present,0,PASS
+vertex 5 inactive slots nodata,0,PASS
+vertex 5 strictly increasing,0,PASS
+vertex 6 year valid range,0,PASS
+vertex 6 corresponds to valid observation,0,PASS
+vertex 6 fitted value present,0,PASS
+vertex 6 inactive slots nodata,0,PASS
+vertex 6 strictly increasing,0,PASS
+vertex 7 year valid range,0,PASS
+vertex 7 corresponds to valid observation,0,PASS
+vertex 7 fitted value present,0,PASS
+vertex 7 inactive slots nodata,0,PASS
+vertex 7 strictly increasing,0,PASS
+all Q3 observations covered by reconstructed segments,0,PASS

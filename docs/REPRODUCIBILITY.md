@@ -1,0 +1,8 @@
+# Core reproducibility audit
+A clean output folder was populated with run_core.py, starting from the six hash-checked original GEE exports. All steps completed in the previous audited execution environment using two Python interpreters. See exact package versions and metric audit in results/reproducibility.
+- 32 archive comparisons passed: exact raster arrays and schema (51 bands across uncertainty assessment/monitoring triage/spatial optimization/access-aware optimization), and 28 selected CSV tables (byte exact or numerical tolerance 1e-9 abs / 1e-8 rel).
+- 23 high-level regression evidence checks passed both on bundled archived metrics and clean-run metrics.
+- All 398 uncertainty assessment internal QA gates passed. All central optimizer constraints passed, all nine access-aware optimization two-stage solver gaps reported zero. Archive and replay compare selection and objectives for primary scenarios.
+- The earlier observation audit–multi-index screening archived QA evidence was inspected and included; it was not run again in this core replay audit. Early GEE acquisition code was unavailable; exact GEE reacquisition untested. No completed independent ground reference available.
+- The tested environment differs from the proposed portable conda environment; CI configuration is included and has not run on GitHub. Code and lightweight checks can run locally without GIS libraries for the archived tests.
+- To compare a clean replay against original analysis archives extracted into uncertainty, cross_sensor, monitoring_triage, spatial_optimization, access_optimization directories: run tests/compare_full_archive_replay.py with --archive, --replay, --out using a GDAL/NumPy environment.

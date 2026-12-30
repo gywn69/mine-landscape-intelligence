@@ -1,0 +1,10 @@
+scenario,capacity,actual_capacity,stage1_status,stage1_gap,stage2_status,stage2_gap,required_proxy_pixels,selected_proxy_pixels,hotspots
+strict,25,25,0,0.0,0,0.0,6168,6177,14
+strict,50,50,0,0.0,0,0.0,10583,10591,27
+strict,100,100,0,0.0,0,0.0,16039,16142,55
+central,25,25,0,0.0,0,0.0,8504,8505,15
+central,50,50,0,0.0,0,0.0,15802,15902,26
+central,100,100,0,0.0,0,0.0,27014,27023,56
+broad,25,25,0,0.0,0,0.0,9000,9046,16
+broad,50,50,0,0.0,0,0.0,17884,17999,25
+broad,100,100,0,0.0,0,0.0,33431,33501,49

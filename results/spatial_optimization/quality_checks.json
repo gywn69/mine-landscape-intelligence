@@ -1,0 +1,10 @@
+{
+  "hotspot_ids_match": true,
+  "all_hotspot_geometries_valid": true,
+  "all_grid_geometries_valid": true,
+  "hotspot_area_raster_vector_match": true,
+  "grid_feature_count_match": true,
+  "all_capacity_constraints": true,
+  "all_retention_constraints": true,
+  "all_main_solver_gap_zero": true
+}

@@ -1,0 +1,52 @@
+table,field,unit,definition
+uncertainty/agreement_by_zone.csv,zone,ID,Z00 aggregate or Z01–Z03 audit partition
+uncertainty/agreement_by_zone.csv,zone_pixels,pixels,supported AOI-center denominator within zone
+uncertainty/agreement_by_zone.csv,same_MMU_class_pixels,pixels,"exact class equality after MMU, all 3 scenarios"
+uncertainty/agreement_by_zone.csv,same_MMU_pct,%,same MMU class pixels / zone pixels ×100
+uncertainty/agreement_by_zone.csv,all3_MMU_rebound_ha,ha,all three scenarios classify rebound 5 or 6 ×0.09 ha
+uncertainty/agreement_by_zone.csv,all3_persistent_ha,ha,all three scenarios classify persistent rebound 6 ×0.09 ha
+cross_sensor/results/annual_agreement_metrics.csv,metric,category,ndvi or nbr
+cross_sensor/results/annual_agreement_metrics.csv,period,year(s),individual year or pooled 2019–2025
+cross_sensor/results/annual_agreement_metrics.csv,eligible_pairs,sample-years,joint valid Landsat/S2 values
+cross_sensor/results/annual_agreement_metrics.csv,expected_pairs,sample-years,480 × number of years
+cross_sensor/results/annual_agreement_metrics.csv,sample_weight_coverage,fraction,design weight represented by eligible paired observations
+cross_sensor/results/annual_agreement_metrics.csv,weight_adjusted_pearson,r,weighted pooled Pearson correlation conditional on eligible data
+cross_sensor/results/annual_agreement_metrics.csv,weight_adjusted_bias,index,weighted Sentinel2 minus Landsat difference
+cross_sensor/results/annual_agreement_metrics.csv,weight_adjusted_mae,index,weighted absolute difference
+cross_sensor/results/annual_agreement_metrics.csv,weight_adjusted_rmse,index,weighted root mean squared difference
+cross_sensor/results/change_threshold_sensitivity.csv,threshold,index,absolute direction threshold
+cross_sensor/results/change_threshold_sensitivity.csv,eligible_samples,sample IDs,paired early/late data eligible
+cross_sensor/results/change_threshold_sensitivity.csv,weight_adjusted_agreement,fraction,weighted direction agreement conditional on eligible points
+cross_sensor/results/change_threshold_sensitivity.csv,agreement_count,sample IDs,matched increase/stable/decrease direction
+monitoring_triage/action_by_zone.csv,action_code,category,exclusive operational action (see action dictionary)
+monitoring_triage/action_by_zone.csv,pixels,pixels,30 m AOI-center cells assigned to action
+monitoring_triage/action_by_zone.csv,hectares,ha,pixels ×0.09
+monitoring_triage/action_by_zone.csv,percent_of_zone,%,action count divided by zone denominator ×100
+spatial_optimization/capacity_scenarios.csv,capacity,cells,maximum equal workload cells selected
+spatial_optimization/capacity_scenarios.csv,strategy,category,area_only or diversified
+spatial_optimization/capacity_scenarios.csv,selected_cells,cells,number actually selected
+spatial_optimization/capacity_scenarios.csv,decline_ha,ha,all recent decline within selected supported cells
+spatial_optimization/capacity_scenarios.csv,decline_pct_of_aoi_signal,%,selected decline / total decline ×100
+spatial_optimization/capacity_scenarios.csv,hotspots_represented,IDs,distinct hotspots with ≥9 shared pixels in one selected cell
+spatial_optimization/capacity_scenarios.csv,hotspots_represented_pct,%,represented / 179 ×100
+spatial_optimization/capacity_scenarios.csv,area_retained_pct,%,selected decline / same-K area-only optimum ×100
+access_optimization/access_sensitivity.csv,scenario,category,"strict, central, broad"
+access_optimization/access_sensitivity.csv,max_slope_deg,degree,upper DSM slope threshold
+access_optimization/access_sensitivity.csv,max_road_distance_m,m,upper distance to mapped road raster center
+access_optimization/access_sensitivity.csv,aoi_proxy_ha,ha,AOI pixels matching historical water/slope/distance proxy
+access_optimization/access_sensitivity.csv,decline_proxy_ha,ha,recent decline ∩ proxy
+access_optimization/access_sensitivity.csv,decline_proxy_pct,%,"proxy-qualified decline / 8,401.23 ha ×100"
+access_optimization/access_sensitivity.csv,candidate_cells,cells,grid cells with >0 proxy-qualified decline
+access_optimization/access_sensitivity.csv,reachable_hotspots,IDs,hotspot IDs with ≥9 proxy-qualified decline pixels in a single grid; not actual reachability
+access_optimization/capacity_comparison.csv,scenario,category,common proxy used to evaluate both old and new solutions
+access_optimization/capacity_comparison.csv,capacity,cells,equal-effort workload size
+access_optimization/capacity_comparison.csv,strategy,category,"phase42_area, phase42_diversified, access_area, access_diversified"
+access_optimization/capacity_comparison.csv,cells_with_proxy_decline,cells,selected grid cells containing >0 qualified decline pixels
+access_optimization/capacity_comparison.csv,full_decline_ha,ha,all spectral decline within selected grids
+access_optimization/capacity_comparison.csv,proxy_decline_ha,ha,subset of full decline meeting proxy
+access_optimization/capacity_comparison.csv,proxy_area_retained_pct,%,qualified decline / matching scenario and capacity maximum ×100
+access_optimization/capacity_comparison.csv,represented_hotspots,IDs,distinct hotspot IDs with >=9 qualified decline pixels in one selected cell
+spatial_optimization/solver_audit.csv and access_optimization/solver_audit.csv,stage1_status,integer,SciPy MILP status 0 = reported optimum
+spatial_optimization/solver_audit.csv and access_optimization/solver_audit.csv,stage1_gap,fraction,reported relative optimality gap of hotspot-representation objective
+spatial_optimization/solver_audit.csv and access_optimization/solver_audit.csv,stage2_status,integer,status of area maximization with preserved representation
+spatial_optimization/solver_audit.csv and access_optimization/solver_audit.csv,stage2_gap,fraction,reported relative optimality gap for second stage

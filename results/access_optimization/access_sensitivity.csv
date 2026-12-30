@@ -1,0 +1,4 @@
+scenario,max_slope_deg,max_road_distance_m,aoi_proxy_ha,decline_proxy_ha,decline_proxy_pct,candidate_cells,reachable_hotspots
+strict,10.0,500.0,24268.05,2732.85,32.5292,749,114
+central,15.0,1000.0,46830.69,5670.45,67.4955,984,160
+broad,25.0,2000.0,63332.37,7824.78,93.1385,1110,175

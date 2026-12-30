@@ -1,0 +1,75 @@
+check,error_count,status
+baseline input counts,0,PASS
+loss delta absent outside loss candidates,0,PASS
+peak recovery delta absent outside paired candidates,0,PASS
+non-overlapping endpoint chronology,0,PASS
+permissive complete class partition,0,PASS
+permissive corroborated classes imply NBR event and loss consensus,0,PASS
+permissive rebound requires paired and gain consensus,0,PASS
+permissive persistent requires recent support,0,PASS
+permissive later loss class needs later NBR event,0,PASS
+baseline complete class partition,0,PASS
+baseline corroborated classes imply NBR event and loss consensus,0,PASS
+baseline rebound requires paired and gain consensus,0,PASS
+baseline persistent requires recent support,0,PASS
+baseline later loss class needs later NBR event,0,PASS
+conservative complete class partition,0,PASS
+conservative corroborated classes imply NBR event and loss consensus,0,PASS
+conservative rebound requires paired and gain consensus,0,PASS
+conservative persistent requires recent support,0,PASS
+conservative later loss class needs later NBR event,0,PASS
+low variability class no qualifying loss,0,PASS
+MMU changes only small event patches,0,PASS
+MMU retained pixels >=9,0,PASS
+Z00 raw class area closure,0,PASS
+Z00 MMU9 class area closure,0,PASS
+Z01 raw class area closure,0,PASS
+Z01 MMU9 class area closure,0,PASS
+Z02 raw class area closure,0,PASS
+Z02 MMU9 class area closure,0,PASS
+Z03 raw class area closure,0,PASS
+Z03 MMU9 class area closure,0,PASS
+SUPPORT raw class area closure,0,PASS
+SUPPORT MMU9 class area closure,0,PASS
+output grid and band count,0,PASS
+raster roundtrip CLASS_RAW,0,PASS
+raster roundtrip CLASS_MMU9,0,PASS
+raster roundtrip CLASS_PERMISSIVE,0,PASS
+raster roundtrip CLASS_CONSERVATIVE,0,PASS
+raster roundtrip CLASS_AGREEMENT_ALL3,0,PASS
+raster roundtrip PATCH_SIZE_PIXELS,0,PASS
+raster roundtrip SMALL_PATCH_FLAG,0,PASS
+raster roundtrip PHASE22_QA_FLAGS,0,PASS
+raster roundtrip SCREEN_OK,0,PASS
+raster roundtrip LOSS_VOTES,0,PASS
+raster roundtrip LOSS_AVAILABLE,0,PASS
+raster roundtrip REBOUND_VOTES,0,PASS
+raster roundtrip REBOUND_AVAILABLE,0,PASS
+raster roundtrip RECENT_VOTES,0,PASS
+raster roundtrip RECENT_AVAILABLE,0,PASS
+raster roundtrip PERSIST_NBR_GATE,0,PASS
+raster roundtrip LOSS_ORIENTED_DELTA_NDVI,0,PASS
+raster roundtrip LOSS_MIN_VALID_YEARS_NDVI,0,PASS
+raster roundtrip LOSS_ORIENTED_DELTA_NDMI,0,PASS
+raster roundtrip LOSS_MIN_VALID_YEARS_NDMI,0,PASS
+raster roundtrip LOSS_ORIENTED_DELTA_BSI,0,PASS
+raster roundtrip LOSS_MIN_VALID_YEARS_BSI,0,PASS
+raster roundtrip LOSS_ORIENTED_DELTA_EVI,0,PASS
+raster roundtrip LOSS_MIN_VALID_YEARS_EVI,0,PASS
+raster roundtrip PEAK_ORIENTED_DELTA_NDVI,0,PASS
+raster roundtrip PEAK_MIN_VALID_YEARS_NDVI,0,PASS
+raster roundtrip PEAK_ORIENTED_DELTA_NDMI,0,PASS
+raster roundtrip PEAK_MIN_VALID_YEARS_NDMI,0,PASS
+raster roundtrip PEAK_ORIENTED_DELTA_BSI,0,PASS
+raster roundtrip PEAK_MIN_VALID_YEARS_BSI,0,PASS
+raster roundtrip PEAK_ORIENTED_DELTA_EVI,0,PASS
+raster roundtrip PEAK_MIN_VALID_YEARS_EVI,0,PASS
+raster roundtrip RECENT_ORIENTED_DELTA_NDVI,0,PASS
+raster roundtrip RECENT_MIN_VALID_YEARS_NDVI,0,PASS
+raster roundtrip RECENT_ORIENTED_DELTA_NDMI,0,PASS
+raster roundtrip RECENT_MIN_VALID_YEARS_NDMI,0,PASS
+raster roundtrip RECENT_ORIENTED_DELTA_BSI,0,PASS
+raster roundtrip RECENT_MIN_VALID_YEARS_BSI,0,PASS
+raster roundtrip RECENT_ORIENTED_DELTA_EVI,0,PASS
+raster roundtrip RECENT_MIN_VALID_YEARS_EVI,0,PASS
+categorical raster exact,0,PASS

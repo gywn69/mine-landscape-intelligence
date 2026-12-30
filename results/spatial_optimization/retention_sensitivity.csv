@@ -1,0 +1,4 @@
+retention_floor,capacity,hotspots,decline_ha,area_retained_pct,stage1_status,stage2_status
+0.8,50,39,1446.21,80.4818,0,0
+0.9,50,25,1628.37,90.6191,0,0
+0.95,50,17,1707.57,95.0265,0,0

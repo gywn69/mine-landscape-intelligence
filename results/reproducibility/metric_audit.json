@@ -1,0 +1,94 @@
+[
+  {
+    "check": "Phase31 audit 398 checks zero violations",
+    "status": "PASS"
+  },
+  {
+    "check": "Z00 support 771985",
+    "status": "PASS"
+  },
+  {
+    "check": "All 3 fits within Z00",
+    "status": "PASS"
+  },
+  {
+    "check": "Unanimous class MMU count",
+    "status": "PASS"
+  },
+  {
+    "check": "ndvi eligible pairs",
+    "status": "PASS"
+  },
+  {
+    "check": "ndvi pooled weighted r",
+    "status": "PASS"
+  },
+  {
+    "check": "nbr eligible pairs",
+    "status": "PASS"
+  },
+  {
+    "check": "nbr pooled weighted r",
+    "status": "PASS"
+  },
+  {
+    "check": "Cross-sensor screen 480 samples",
+    "status": "PASS"
+  },
+  {
+    "check": "Cross-sensor screen directions",
+    "status": "PASS"
+  },
+  {
+    "check": "Exclusive operational classes total",
+    "status": "PASS"
+  },
+  {
+    "check": "Operational area closure",
+    "status": "PASS"
+  },
+  {
+    "check": "Recent dual-index decline area",
+    "status": "PASS"
+  },
+  {
+    "check": "Hotspot and planning-cell counts",
+    "status": "PASS"
+  },
+  {
+    "check": "P42 25 capacity & hotspot objective",
+    "status": "PASS"
+  },
+  {
+    "check": "P42 50 capacity & hotspot objective",
+    "status": "PASS"
+  },
+  {
+    "check": "P42 100 capacity & hotspot objective",
+    "status": "PASS"
+  },
+  {
+    "check": "P42 all solver gaps zero",
+    "status": "PASS"
+  },
+  {
+    "check": "Proxy scenario areas",
+    "status": "PASS"
+  },
+  {
+    "check": "P43 central 50 baseline and revised qualified area",
+    "status": "PASS"
+  },
+  {
+    "check": "P43 central 50 qualified hotspot count",
+    "status": "PASS"
+  },
+  {
+    "check": "P43 central 50 qualified cells",
+    "status": "PASS"
+  },
+  {
+    "check": "P43 all 9 solver optimum and retention constraints",
+    "status": "PASS"
+  }
+]
